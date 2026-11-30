@@ -1,0 +1,393 @@
+{
+  "grouping_method": "Top-level acquisition folder",
+  "pilot_groups": [
+    "2021_08_26 5nm Au nanoparticles on C",
+    "2022_02_02 5nm Ag nanoparticles on UTC",
+    "2023_01_23 5nm CdSe nanoparticles on UTC"
+  ],
+  "counts": {
+    "pilot": 0,
+    "same_group_evaluation": 0,
+    "unseen_group_evaluation": 54
+  },
+  "records": [
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_01.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_01_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_02.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_02_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_03.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_03_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_05.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_05_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_06.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_06_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_07.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_07_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_08.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_08_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_09.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_09_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_10.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_10_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_11.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_11_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_12.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_12_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_13.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_13_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_14.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_14_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_15.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_15_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_16.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_16_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_01.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_01_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_02.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_02_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_03.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_03_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_04.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_04_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_05.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_05_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_06.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_06_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_07.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_07_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_08.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_08_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_09.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_09_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_10.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_10_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_11.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_11_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_13.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_13_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_14.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_14_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_15.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_15_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_16.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_16_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_17.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_17_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_01.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_01_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_02.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_02_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_03.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_03_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_04.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_04_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_05.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_05_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_06.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_06_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_07.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_07_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_08.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_08_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_09.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_09_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_10.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_10_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_11.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_11_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_12.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_12_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_13.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_13_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_15.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_15_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_16.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_16_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_17.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_17_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_12.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_12_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_13.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_13_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_14.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_14_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_15.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_15_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_16.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_16_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_17.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_17_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    },
+    {
+      "image": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_18.dm3",
+      "mask": "2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_18_label.png",
+      "material": "Au",
+      "acquisition_group": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+      "subset": "unseen_group_evaluation"
+    }
+  ]
+}

@@ -11,9 +11,6 @@ import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from skimage.filters import threshold_otsu
-from reportlab.platypus import SimpleDocTemplate, Paragraph, Spacer, Image as PDFImage, Table, TableStyle
-from reportlab.lib.styles import getSampleStyleSheet
-from reportlab.lib import colors
 
 ROOT=Path(__file__).resolve().parent.parent
 OUT=ROOT/'artifacts'; OUT.mkdir(exist_ok=True)
@@ -72,7 +69,7 @@ def main():
     if not fit.any() or not valid.any():
         raise ValueError('Missing fitting or validation fold')
 
-    epochs = int(os.environ.get('TEM_EPOCHS', '30'))
+    epochs = int(os.environ.get('TEM_EPOCHS', '3'))
     if epochs < 1:
         raise ValueError('TEM_EPOCHS must be at least 1')
     device = torch.device('cuda' if torch.cuda.is_available() else
@@ -164,13 +161,14 @@ def main():
         'test_metrics': {
             'unet': metrics(predicted, ty),
             'negative_all_background': metrics(dummy, ty),
-            'classical_otsu_comparator': metrics(otsu, ty)
+            'classical_otsu_comparator': metrics(otsu, ty),
+            'positive_ground_truth_identity': metrics(ty, ty)
         },
         'notes': [
-            'Held-out test labels used only for final evaluation, not model or threshold selection.',
+            'Within this run, test labels are used only for evaluation, not checkpoint or threshold selection.',
             'Best checkpoint selected by validation loss; threshold selected by validation Dice.',
             'Otsu is a classical comparator, not a guaranteed positive upper bound.',
-            'Only EMPS images have verified supervised masks in this workflow.',
+            'Only EMPS is used for supervised training.',
             'Fold 0 of training data used for validation; remaining four folds used for fitting.'
         ]
     }
@@ -201,75 +199,9 @@ def main():
     fig.savefig(OUT / 'predictions.png', dpi=130)
     plt.close(fig)
 
-    styles = getSampleStyleSheet()
-    doc = SimpleDocTemplate(str(ROOT / 'report.pdf'), pagesize=(595, 842),
-                            rightMargin=48, leftMargin=48)
-    story = [
-        Paragraph('EMPS Nanoparticle Segmentation: Model &amp; Report Part I', styles['Title']),
-        Spacer(1, 12),
-        Paragraph('Methods and reproducibility', styles['Heading2']),
-        Paragraph(f'A compact U-Net was trained for {epochs} epochs with BCE + soft Dice loss '
-                  f'and Adam (learning rate 0.001). EMPS has {len(x)} training and {len(tx)} '
-                  f'held-out evaluation image/mask pairs, resized to 256 × 256. '
-                  f'The training portion contains {fit.sum()} fitting and {valid.sum()} validation '
-                  f'samples using deterministic group-aware fold identifiers. '
-                  f'The best epoch ({best_epoch}) was chosen by validation loss, and '
-                  f'the prediction threshold ({threshold:.2f}) by validation Dice. '
-                  f'The held-out test set was not used for model selection.', styles['BodyText']),
-        Spacer(1, 10), Paragraph('Held-out evaluation', styles['Heading2'])
-    ]
-    rows = [['Method', 'Mean Dice', 'Mean IoU']] + [
-        [name, f'{vals["dice"]:.4f}', f'{vals["iou"]:.4f}']
-        for name, vals in results['test_metrics'].items()
-    ]
-    table = Table(rows, colWidths=[235, 100, 100])
-    table.setStyle(TableStyle([
-        ('BACKGROUND', (0, 0), (-1, 0), colors.lightgrey),
-        ('GRID', (0, 0), (-1, -1), 0.5, colors.grey),
-        ('BOTTOMPADDING', (0, 0), (-1, -1), 7)
-    ]))
-    story.append(table)
-    story += [
-        Spacer(1, 10), Paragraph('Training loss', styles['Heading2']),
-        PDFImage(str(OUT / 'loss.png'), width=430, height=251),
-        Paragraph('Example predictions (held-out test images)', styles['Heading2']),
-        PDFImage(str(OUT / 'predictions.png'), width=470, height=235),
-        Spacer(1, 10), Paragraph('Interpretation and limitations', styles['Heading2']),
-        Paragraph('The all-background negative control checks whether the U-Net improves '
-                  'on a trivial predictor. Otsu thresholding is a non-learned classical '
-                  'comparator, not an assured upper bound. Model selection and threshold '
-                  'selection use validation data only. EMPS acquisition groups are '
-                  'undocumented; filename-family and exact-pixel grouping reduce but '
-                  'cannot eliminate leakage risk. HRTEM and Co3O4 are excluded from '
-                  'supervised training because equivalent masks were not validated.',
-                  styles['BodyText'])
-    ]
-    story += [
-        Spacer(1, 12),
-        Paragraph('Conclusion', styles['Heading2']),
-        Paragraph(
-            'This study demonstrates the feasibility of using a compact U-Net '
-            'architecture for automated nanoparticle segmentation in TEM images. '
-            'After 30 training epochs, the U-Net achieved a mean Dice score of '
-            '0.6173 and a mean IoU of 0.4746 on the held-out test set, '
-            'outperforming both the all-background negative control '
-            '(Dice = 0.0000) and classical Otsu thresholding '
-            '(Dice = 0.2979). '
-            'Although the U-Net demonstrated improved segmentation performance, '
-            'visual inspection revealed inaccuracies in particle boundaries '
-            'and regions containing closely spaced nanoparticles. '
-            'Future improvements could include data augmentation, additional '
-            'training, hyperparameter optimization, and more advanced U-Net '
-            'architectures. Overall, these results establish a useful baseline '
-            'for further development of automated TEM nanoparticle segmentation.',
-            styles['BodyText']
-        )
-    ]
-    doc.build(story)
-    print('Generated artifacts/results.json, artifacts/loss.png, '
-          'artifacts/predictions.png, report.pdf', flush=True)
+    torch.save({'model_state_dict': best_state, 'best_epoch': best_epoch,
+                'threshold': threshold}, OUT / 'best_model.pt')
     print(json.dumps(results['test_metrics'], indent=2), flush=True)
-
 
 if __name__ == '__main__':
     main()

@@ -1,0 +1,28 @@
+{
+  "groups": 11,
+  "replicates": 20000,
+  "seed": 42,
+  "image_weighted_difference": -0.09027589422861668,
+  "image_weighted_interval": [
+    -0.2854408844813173,
+    0.056277049617412776
+  ],
+  "group_balanced_difference": -0.061233345524387334,
+  "group_balanced_interval": [
+    -0.22900820622718204,
+    0.07059311921501375
+  ],
+  "leave_one_group_out_image_weighted": {
+    "2021_08_26 5nm Au nanoparticles on C": -0.0955002134945189,
+    "2021_09_02 10nm Au nanoparticles on UT C": -0.039009872637128684,
+    "2021_10_06 20nm Au nanoparticles on UTC": -0.022622482030509514,
+    "2021_10_06 2p2nm Au nanoparticles on UTC": -0.11131914251991312,
+    "2021_10_06 5nm Au nanoparticles on UTC": -0.12604562472067546,
+    "2021_12_15 5nm Au nanoparticles on 5nm SiN": -0.11324158523337755,
+    "2022_02_02 5nm Ag nanoparticles on UTC": -0.10847964324652519,
+    "2022_06_15 5nm Au nanoparticle on UTC noise series": -0.0964625090141333,
+    "2022_10_25 5nm Au nanoparticles on UTC": -0.0940163459238397,
+    "2022_11_09 5nm Au nanoparticles on UTC": -0.09135834581989734,
+    "2023_01_23 5nm CdSe nanoparticles on UTC": -0.09715742374876588
+  }
+}

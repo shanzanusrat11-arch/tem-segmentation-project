@@ -1,0 +1,343 @@
+{
+  "experiment": "Full-image pilot reproduction",
+  "checkpoint_sha256": "9cc32a686193ac69a00effff8743f0e46439c1da57a5445db3386ea888dfb14d",
+  "threshold": 0.5,
+  "images_tested": 9,
+  "images_passed": 9,
+  "all_passed": true,
+  "individual_results": [
+    {
+      "material": "Au",
+      "image": "2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_01.dm3",
+      "passed": true,
+      "comparisons": {
+        "dice": {
+          "expected": 0.03317535545023697,
+          "actual": 0.03317535545023697,
+          "matched": true
+        },
+        "iou": {
+          "expected": 0.016867469879518072,
+          "actual": 0.016867469879518072,
+          "matched": true
+        },
+        "precision": {
+          "expected": 0.35,
+          "actual": 0.35,
+          "matched": true
+        },
+        "recall": {
+          "expected": 0.017412935323383085,
+          "actual": 0.017412935323383085,
+          "matched": true
+        },
+        "true_foreground_fraction": {
+          "expected": 0.006134033203125,
+          "actual": 0.006134033203125,
+          "matched": true
+        },
+        "predicted_foreground_fraction": {
+          "expected": 0.00030517578125,
+          "actual": 0.00030517578125,
+          "matched": true
+        }
+      }
+    },
+    {
+      "material": "Au",
+      "image": "2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_02.dm3",
+      "passed": true,
+      "comparisons": {
+        "dice": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "iou": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "precision": {
+          "expected": null,
+          "actual": null,
+          "matched": true
+        },
+        "recall": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "true_foreground_fraction": {
+          "expected": 0.00592041015625,
+          "actual": 0.00592041015625,
+          "matched": true
+        },
+        "predicted_foreground_fraction": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        }
+      }
+    },
+    {
+      "material": "Au",
+      "image": "2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_03.dm3",
+      "passed": true,
+      "comparisons": {
+        "dice": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "iou": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "precision": {
+          "expected": null,
+          "actual": null,
+          "matched": true
+        },
+        "recall": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "true_foreground_fraction": {
+          "expected": 0.0107574462890625,
+          "actual": 0.0107574462890625,
+          "matched": true
+        },
+        "predicted_foreground_fraction": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        }
+      }
+    },
+    {
+      "material": "Ag",
+      "image": "2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_160kx_1310e_0p3192s_01.dm3",
+      "passed": true,
+      "comparisons": {
+        "dice": {
+          "expected": 0.031382845711427854,
+          "actual": 0.031382845711427854,
+          "matched": true
+        },
+        "iou": {
+          "expected": 0.015941568751984755,
+          "actual": 0.015941568751984755,
+          "matched": true
+        },
+        "precision": {
+          "expected": 1.0,
+          "actual": 1.0,
+          "matched": true
+        },
+        "recall": {
+          "expected": 0.015941568751984755,
+          "actual": 0.015941568751984755,
+          "matched": true
+        },
+        "true_foreground_fraction": {
+          "expected": 0.2402496337890625,
+          "actual": 0.2402496337890625,
+          "matched": true
+        },
+        "predicted_foreground_fraction": {
+          "expected": 0.0038299560546875,
+          "actual": 0.0038299560546875,
+          "matched": true
+        }
+      }
+    },
+    {
+      "material": "Ag",
+      "image": "2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_160kx_1310e_0p3192s_02.dm3",
+      "passed": true,
+      "comparisons": {
+        "dice": {
+          "expected": 0.13590831152423066,
+          "actual": 0.13590831152423066,
+          "matched": true
+        },
+        "iou": {
+          "expected": 0.07290859798605732,
+          "actual": 0.07290859798605732,
+          "matched": true
+        },
+        "precision": {
+          "expected": 0.7231113956466069,
+          "actual": 0.7231113956466069,
+          "matched": true
+        },
+        "recall": {
+          "expected": 0.07500249012251403,
+          "actual": 0.07500249012251403,
+          "matched": true
+        },
+        "true_foreground_fraction": {
+          "expected": 0.4595794677734375,
+          "actual": 0.4595794677734375,
+          "matched": true
+        },
+        "predicted_foreground_fraction": {
+          "expected": 0.04766845703125,
+          "actual": 0.04766845703125,
+          "matched": true
+        }
+      }
+    },
+    {
+      "material": "Ag",
+      "image": "2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_160kx_1310e_0p3192s_03.dm3",
+      "passed": true,
+      "comparisons": {
+        "dice": {
+          "expected": 0.17219598583234946,
+          "actual": 0.17219598583234946,
+          "matched": true
+        },
+        "iou": {
+          "expected": 0.09420921745308918,
+          "actual": 0.09420921745308918,
+          "matched": true
+        },
+        "precision": {
+          "expected": 0.5752317097219484,
+          "actual": 0.5752317097219484,
+          "matched": true
+        },
+        "recall": {
+          "expected": 0.10125308063452393,
+          "actual": 0.10125308063452393,
+          "matched": true
+        },
+        "true_foreground_fraction": {
+          "expected": 0.4395904541015625,
+          "actual": 0.4395904541015625,
+          "matched": true
+        },
+        "predicted_foreground_fraction": {
+          "expected": 0.0773773193359375,
+          "actual": 0.0773773193359375,
+          "matched": true
+        }
+      }
+    },
+    {
+      "material": "CdSe",
+      "image": "2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_01.dm3",
+      "passed": true,
+      "comparisons": {
+        "dice": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "iou": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "precision": {
+          "expected": null,
+          "actual": null,
+          "matched": true
+        },
+        "recall": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "true_foreground_fraction": {
+          "expected": 0.160675048828125,
+          "actual": 0.160675048828125,
+          "matched": true
+        },
+        "predicted_foreground_fraction": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        }
+      }
+    },
+    {
+      "material": "CdSe",
+      "image": "2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_02.dm3",
+      "passed": true,
+      "comparisons": {
+        "dice": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "iou": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "precision": {
+          "expected": null,
+          "actual": null,
+          "matched": true
+        },
+        "recall": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "true_foreground_fraction": {
+          "expected": 0.2003936767578125,
+          "actual": 0.2003936767578125,
+          "matched": true
+        },
+        "predicted_foreground_fraction": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        }
+      }
+    },
+    {
+      "material": "CdSe",
+      "image": "2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_03.dm3",
+      "passed": true,
+      "comparisons": {
+        "dice": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "iou": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "precision": {
+          "expected": null,
+          "actual": null,
+          "matched": true
+        },
+        "recall": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        },
+        "true_foreground_fraction": {
+          "expected": 0.2114715576171875,
+          "actual": 0.2114715576171875,
+          "matched": true
+        },
+        "predicted_foreground_fraction": {
+          "expected": 0.0,
+          "actual": 0.0,
+          "matched": true
+        }
+      }
+    }
+  ]
+}

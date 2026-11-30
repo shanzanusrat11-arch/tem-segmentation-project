@@ -1,0 +1,29 @@
+{
+  "experiment": "HRTEM supplementary frozen-model evaluation",
+  "training_dataset": "EMPS",
+  "model": "TinyUNet",
+  "best_epoch": 97,
+  "training_epochs": 100,
+  "fine_tuning": false,
+  "extraction_size": 256,
+  "model_input_size": 256,
+  "stride": 128,
+  "overlap_fraction": 0.5,
+  "stitching": "weighted Hann averaging",
+  "minimum_weight": 0.001,
+  "threshold": 0.5,
+  "batch_size": 8,
+  "selection_dataset": "9-image HRTEM pilot",
+  "pilot_group_prefixes": [
+    "2021_08_26",
+    "2022_02_02",
+    "2023_01_23"
+  ],
+  "expected_dataset_counts": {
+    "total": 54,
+    "pilot": 0,
+    "same_group_evaluation": 0,
+    "unseen_group_evaluation": 54
+  },
+  "configuration_frozen": true
+}

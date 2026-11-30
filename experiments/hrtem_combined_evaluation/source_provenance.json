@@ -1,0 +1,105 @@
+{
+  "original": {
+    "path": "experiments/hrtem_final_evaluation/final_results_cpu.json",
+    "sha256": "582dfea284fd2c140fc0e3bf57d4c8f48ae655373caa6583af285740d427d46b",
+    "images": 344,
+    "identity": {
+      "checkpoint_sha256": "9cc32a686193ac69a00effff8743f0e46439c1da57a5445db3386ea888dfb14d",
+      "config_sha256": "596cc00c17e9c4c9dcf027d658f8881082de0856376b7d38642cbeb20ce1f356",
+      "manifest_sha256": "285a48de9ff2c8d9b62db1d6e0029e4f0a3ffdb48962abee649ebbd5b6248611",
+      "architecture_sha256": "69e5347645f59a7cc3387fd8a63a685289b2cab08de8abe4bc10c2e9f6b0a816",
+      "script_sha256": "b55be9b8a3df449aa0599e65f3578f3a021aa6f988616e65237422a74daa858b",
+      "device": "cpu",
+      "torch_version": "2.15.0+cpu",
+      "pilot_mode": false
+    },
+    "configuration": {
+      "experiment": "HRTEM final zero-shot evaluation",
+      "training_dataset": "EMPS",
+      "model": "TinyUNet",
+      "best_epoch": 97,
+      "training_epochs": 100,
+      "fine_tuning": false,
+      "extraction_size": 256,
+      "model_input_size": 256,
+      "stride": 128,
+      "overlap_fraction": 0.5,
+      "stitching": "weighted Hann averaging",
+      "minimum_weight": 0.001,
+      "threshold": 0.5,
+      "batch_size": 8,
+      "selection_dataset": "9-image HRTEM pilot",
+      "pilot_group_prefixes": [
+        "2021_08_26",
+        "2022_02_02",
+        "2023_01_23"
+      ],
+      "expected_dataset_counts": {
+        "total": 353,
+        "pilot": 9,
+        "same_group_evaluation": 65,
+        "unseen_group_evaluation": 279
+      },
+      "configuration_frozen": true
+    }
+  },
+  "supplementary": {
+    "path": "experiments/hrtem_supplementary_evaluation/final_results_cpu.json",
+    "sha256": "ec74a55067c59c9880789a4b5599a986b1d6458f38da0f4f773e6a40f2089650",
+    "images": 54,
+    "identity": {
+      "checkpoint_sha256": "9cc32a686193ac69a00effff8743f0e46439c1da57a5445db3386ea888dfb14d",
+      "config_sha256": "3590f9a93dccbdc03e7d9735ba1d64ca95013817885d3ecb697878c54848beae",
+      "manifest_sha256": "ad9ce1eb7e8a55f7a0464d0b91408faaa6ee0cdddd35512e3d6bf6e06aa01bc1",
+      "architecture_sha256": "69e5347645f59a7cc3387fd8a63a685289b2cab08de8abe4bc10c2e9f6b0a816",
+      "script_sha256": "b025b574b7ad520bf8c9fb7e17812f81031e39aea9fa3b91f100703ff9fa98e7",
+      "device": "cpu",
+      "torch_version": "2.15.0+cpu",
+      "pilot_mode": false
+    },
+    "configuration": {
+      "experiment": "HRTEM supplementary frozen-model evaluation",
+      "training_dataset": "EMPS",
+      "model": "TinyUNet",
+      "best_epoch": 97,
+      "training_epochs": 100,
+      "fine_tuning": false,
+      "extraction_size": 256,
+      "model_input_size": 256,
+      "stride": 128,
+      "overlap_fraction": 0.5,
+      "stitching": "weighted Hann averaging",
+      "minimum_weight": 0.001,
+      "threshold": 0.5,
+      "batch_size": 8,
+      "selection_dataset": "9-image HRTEM pilot",
+      "pilot_group_prefixes": [
+        "2021_08_26",
+        "2022_02_02",
+        "2023_01_23"
+      ],
+      "expected_dataset_counts": {
+        "total": 54,
+        "pilot": 0,
+        "same_group_evaluation": 0,
+        "unseen_group_evaluation": 54
+      },
+      "configuration_frozen": true
+    }
+  },
+  "pilot": {
+    "path": "experiments/hrtem_final_evaluation/pilot_reproduction_cpu.json",
+    "sha256": "84f2d0235fa6e443a409735fedc8d09acbc49fb3c1491544998c21250bd47810",
+    "images": 9,
+    "identity": {
+      "checkpoint_sha256": "9cc32a686193ac69a00effff8743f0e46439c1da57a5445db3386ea888dfb14d",
+      "config_sha256": "596cc00c17e9c4c9dcf027d658f8881082de0856376b7d38642cbeb20ce1f356",
+      "manifest_sha256": "285a48de9ff2c8d9b62db1d6e0029e4f0a3ffdb48962abee649ebbd5b6248611",
+      "architecture_sha256": "69e5347645f59a7cc3387fd8a63a685289b2cab08de8abe4bc10c2e9f6b0a816",
+      "script_sha256": "b55be9b8a3df449aa0599e65f3578f3a021aa6f988616e65237422a74daa858b",
+      "device": "cpu",
+      "torch_version": "2.15.0+cpu",
+      "pilot_mode": true
+    }
+  }
+}

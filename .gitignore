@@ -5,5 +5,11 @@ __pycache__/
 Data/Raw/
 Data/Database/*.db
 data/inputs/
-artifacts/
-report.pdf
+/artifacts/
+/report.pdf
+/report-archived.pdf
+/experiments/**/*.bak
+/experiments/**/*_backup.json
+
+# Historical EMPS qualitative figure retained locally
+/experiments/gpu_100_epochs_checkpoint/artifacts/predictions.png

@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import json
 import sqlite3
+from contextlib import closing
 from collections import defaultdict
 from pathlib import Path
 
@@ -32,7 +33,7 @@ def image_fingerprint(path):
 def rows_from_database():
     if not DB.is_file():
         raise FileNotFoundError(f'Missing database: {DB}. Run just first.')
-    with sqlite3.connect(DB) as con:
+    with closing(sqlite3.connect(DB)) as con:
         rows = con.execute('''SELECT image_id, image_path, label_path, split
                               FROM images WHERE source_dataset = 'EMPS'
                               ORDER BY image_id''').fetchall()

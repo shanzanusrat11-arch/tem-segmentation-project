@@ -2,6 +2,7 @@
 import hashlib
 import json
 import sqlite3
+from contextlib import closing
 from pathlib import Path
 
 import numpy as np
@@ -32,7 +33,7 @@ def main():
         if g in fold_by_group:
             assert fold_by_group[g] == r['fold'], 'Cross-validation group leakage'
         fold_by_group[g] = r['fold']
-    with sqlite3.connect(ROOT / 'Data/Database/microscopy.db') as con:
+    with closing(sqlite3.connect(ROOT / 'Data/Database/microscopy.db')) as con:
         expected = {row[0] for row in con.execute("SELECT image_id FROM images WHERE source_dataset='EMPS' ORDER BY image_id")}
     assert set(ids) == expected, 'Tensor manifest does not match SQLite records'
     for name, subset in [('train', train), ('eval', eval_)]:

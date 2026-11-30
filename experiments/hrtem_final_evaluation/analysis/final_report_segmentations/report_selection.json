@@ -1,0 +1,14 @@
+{
+  "selection_type": "Diagnostic report examples",
+  "total_available": 32,
+  "selected_for_report": 6,
+  "selection_reasons": {
+    "07_Au": "Excellent full-image segmentation",
+    "09_Au": "Median paired-difference example",
+    "12_Au": "Failure of both inference strategies",
+    "14_Au": "Meaningful patch-based improvement",
+    "20_Ag": "Patch foreground over-segmentation",
+    "31_CdSe": "Partial particle localization"
+  },
+  "statistically_representative": false
+}
