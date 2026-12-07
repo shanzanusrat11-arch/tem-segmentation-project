@@ -22,18 +22,24 @@ clean:
 submission: pipeline
 	python src/check_tensors.py
 	$(MAKE) train
+	$(MAKE) analyze
 	$(MAKE) report
 train:
 	python src/train_report.py
 report:
+	python analysis/build_phase1_report_data.py
 	python analysis/build_report_data.py
+	test -s artifacts/phase1_report_data.json
 	test -s artifacts/report_data.json
 	typst compile report.typ report.pdf
 	test -s artifacts/results.json && test -s report.pdf
 reproduce: pipeline
 	python src/check_tensors.py
 	python src/reproduce_archived_predictions.py
+	$(MAKE) analyze
+	python analysis/build_phase1_report_data.py
 	python analysis/build_report_data.py
+	test -s artifacts/phase1_report_data.json
 	test -s artifacts/report_data.json
 	typst compile --input mode=archive report.typ report-archived.pdf
 	test -s report-archived.pdf
@@ -42,6 +48,8 @@ hrtem-audit: hrtem
 
 .PHONY: analyze
 analyze:
+	python experiments/hrtem_combined_evaluation/analysis/analyze_results.py
+	python experiments/hrtem_combined_evaluation/analysis/hrtem_figures/make_figures.py
 	python experiments/multidomain_finetuning/analysis/analyze_results.py
 	python experiments/multidomain_finetuning/analysis/analyze_uncertainty.py
 	python experiments/multidomain_finetuning/analysis/make_figures.py

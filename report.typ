@@ -1,6 +1,7 @@
 
 #import "report_sections/dynamic_results.typ": *
 #let md = json("artifacts/report_data.json")
+#let p1 = json("artifacts/phase1_report_data.json")
 
 #set page(paper: "a4", margin: (x: 19mm, y: 19mm), numbering: "1")
 #set text(size: 10.5pt, lang: "en")
@@ -16,11 +17,31 @@
 #let g = json(gpu + "results.json")
 #let analysis = "experiments/hrtem_combined_evaluation/analysis/"
 #let figs = analysis + "hrtem_figures/"
-#let s = json(analysis + "statistical_summary.json")
-#let u = json(figs + "uncertainty.json")
+#let s = p1.hrtem
+#let u = p1.uncertainty
 #let q = "experiments/hrtem_final_evaluation/analysis/final_report_segmentations/"
 #let f(x) = str(calc.round(x, digits: 4))
 #let m = s.overall.methods
+
+#let preferred(full, patch) = {
+  if full > patch {
+    "full-image inference"
+  } else if patch > full {
+    "patch inference"
+  } else {
+    "neither method (tie)"
+  }
+}
+
+#let bias(predicted, reference) = {
+  if predicted > reference {
+    "overprediction"
+  } else if predicted < reference {
+    "underprediction"
+  } else {
+    "equal mean foreground coverage"
+  }
+}
 #let avg(method, metric) = f(m.at(method).metrics.at(metric).mean)
 #let plot(name, cap, w: 68%) = figure(image(figs + name + ".png", width: w), caption: cap)
 #let label-method(k) = (unet: "U-Net", negative_all_background: "All-background control", classical_otsu_comparator: "Otsu thresholding", positive_ground_truth_identity: "Ground-truth identity (oracle)").at(k, default: k.replace("_", " "))
@@ -117,8 +138,8 @@ $ "Precision" = "TP"/("TP" + "FP"), quad "Recall" = "TP"/("TP" + "FN"). $
 Metrics are computed per image and averaged, rather than pooling all pixels across images. EMPS overlap metrics assign one when both masks are empty. In the HRTEM held-out comparison, reference masks are nonempty; precision is undefined for empty predictions and excluded from its mean. Empty prediction counts are reported separately. The all-background predictor is a negative control. Fixed bright-foreground Otsu is a classical comparator, not an assured positive control. The ground-truth identity oracle in the live pipeline checks the metric implementation by comparing each reference with itself; it is not a practical predictor. The original archived run did not record this oracle result.
 = Phase I: EMPS segmentation results
 == Archived optimization comparison
-#table(columns: (2fr, 1fr, 1fr), table.header([Run], [Dice], [IoU]), [30 epochs, CPU], [0.6173], [0.4746], [100 epochs, GPU], [#f(g.test_metrics.unet.dice)], [#f(g.test_metrics.unet.iou)], [Otsu], [0.2979], [0.2338])
-The 100-epoch archived model improves Dice by approximately 20.4% relative to the earlier 30-epoch run and achieves about 2.5 times the Otsu Dice. This is a descriptive comparison, not a controlled ablation: device and training duration differ. The optimized model still exhibits boundary and interior errors and may merge neighboring particles. These results motivate the more demanding external evaluation.
+#table(columns: (2fr, 1fr, 1fr), table.header([Run], [Dice], [IoU]), [#p1.cpu_training.epochs epochs, CPU], [#f(p1.cpu.unet.dice)], [#f(p1.cpu.unet.iou)], [100 epochs, GPU], [#f(g.test_metrics.unet.dice)], [#f(g.test_metrics.unet.iou)], [Otsu], [#f(p1.gpu.classical_otsu_comparator.dice)], [#f(p1.gpu.classical_otsu_comparator.iou)])
+The 100-epoch archived model has a relative Dice change of approximately #(calc.round(p1.derived.gpu_cpu_dice_improvement_percent, digits: 1))% compared with the earlier 30-epoch run and achieves about #(calc.round(p1.derived.gpu_otsu_dice_ratio, digits: 2)) times the Otsu Dice. This is a descriptive comparison, not a controlled ablation: device and training duration differ. The optimized model still exhibits boundary and interior errors and may merge neighboring particles. These results motivate the more demanding external evaluation.
 = Phase I: HRTEM transfer methodology
 All Phase I HRTEM transfer results use the frozen 100-epoch GPU checkpoint (epoch 97, threshold 0.50). No HRTEM images were used to update model weights. Each DM3 image is read as a finite two-dimensional array, globally min-max normalized and quantized to uint8. The corresponding PNG mask is binary. The two inference strategies use the same normalized source image and network.
 
@@ -128,35 +149,123 @@ All Phase I HRTEM transfer results use the frozen 100-epoch GPU checkpoint (epoc
 
 == Pilot configuration selection
 Nine images (three each of Au, Ag and CdSe) were used to compare inference configurations. The 512-pixel configurations resize patches to the model input and upsample probabilities back to the extraction grid. Multiscale inference averages the two stitched probability maps before thresholding. The table reports archived common-grid pilot Dice; the highest mean determined the universal configuration used for non-pilot evaluation.
-#table(columns: (2.5fr, 1fr, 1fr, 1fr, 1fr), table.header([Configuration], [Au], [Ag], [CdSe], [Mean]), [Full image], [0.0111], [0.1132], [0.0000], [0.0414], [256, no overlap], [0.0154], [0.4496], [0.3022], [0.2557], [512, no overlap], [0.2690], [0.2468], [0.0000], [0.1719], [256, 50% overlap], [0.0150], [0.4853], [0.3460], [*0.2821*], [512, 50% overlap], [0.2837], [0.2773], [0.0000], [0.1870], [Multiscale overlap], [0.1143], [0.3892], [0.0001], [0.1679])
+#table(
+  columns: (2.5fr, 1fr, 1fr, 1fr, 1fr),
+  table.header([Configuration], [Au], [Ag], [CdSe], [Mean]),
+  ..p1.pilot.map(row => (
+    row.configuration,
+    f(row.by_material.Au.dice),
+    f(row.by_material.Ag.dice),
+    f(row.by_material.CdSe.dice),
+    if row.dice == p1.best_pilot.dice {
+      strong(f(row.dice))
+    } else {
+      f(row.dice)
+    },
+  )).flatten(),
+)
 The selected 256-pixel overlapping configuration is not optimal for every pilot material. Pilot labels informed inference selection, so the experiment is weight-frozen transfer rather than completely untuned zero-shot evaluation. No material-specific routing was used.
 
 == Non-pilot evaluation population
-The final population comprises #s.held_out_images images: #s.material_counts.Au Au, #s.material_counts.Ag Ag and #s.material_counts.CdSe CdSe. Of these, 65 belong to folder groups represented in the pilot and 333 belong to other groups (all Au). There are 11 folder-based acquisition proxies. The original 344-image evaluation was supplemented with 54 recovered Au images; the combined analysis preserves both source results. Pilot images are excluded. The grouping does not establish independent physical specimens.
+The final population comprises #s.held_out_images images: #s.material_counts.Au Au, #s.material_counts.Ag Ag and #s.material_counts.CdSe CdSe. Of these, 65 belong to folder groups represented in the pilot and 333 belong to other groups (all Au). There are #p1.derived.groups_total folder-based acquisition proxies. The original 344-image evaluation was supplemented with 54 recovered Au images; the combined analysis preserves both source results. Pilot images are excluded. The grouping does not establish independent physical specimens.
 = Phase I: HRTEM transfer results
 #table(columns: (2fr, 1fr, 1fr, 1fr), table.header([Metric], [Full common], [Patch common], [Patch native]), [Mean Dice], [#avg("full_image", "dice")], [#avg("patch_common", "dice")], [#avg("patch_native", "dice")], [Mean IoU], [#avg("full_image", "iou")], [#avg("patch_common", "iou")], [#avg("patch_native", "iou")], [Median Dice], [#f(m.full_image.metrics.dice.median)], [#f(m.patch_common.metrics.dice.median)], [#f(m.patch_native.metrics.dice.median)], [Mean precision], [#avg("full_image", "precision")], [#avg("patch_common", "precision")], [#avg("patch_native", "precision")], [Mean recall], [#avg("full_image", "recall")], [#avg("patch_common", "recall")], [#avg("patch_native", "recall")], [Empty predictions], [#m.full_image.empty_predictions], [#m.patch_common.empty_predictions], [#m.patch_native.empty_predictions])
-#plot("01_overall", [Image-weighted mean Dice, IoU and recall for all 398 non-pilot images on the common grid. Higher patch recall accompanies lower overlap scores.])
-The common-grid mean Dice values are #avg("full_image", "dice") and #avg("patch_common", "dice") for full-image and patch inference, respectively. The median and recall values in the table provide complementary measures of performance. Native and common-grid patch means are close, but this does not imply equivalence at individual-pixel or particle level. Both approaches perform substantially worse than the archived EMPS model on its own test distribution.
+#plot("01_overall", [Image-weighted mean Dice, IoU and recall for all #s.held_out_images non-pilot images on the common grid.])
+The common-grid mean Dice values are #avg("full_image", "dice") and #avg("patch_common", "dice") for full-image and patch inference, respectively. The median and recall values in the table provide complementary measures of performance. The absolute difference between native and common-grid
+patch mean Dice is
+#f(calc.abs(
+  m.patch_native.metrics.dice.mean -
+  m.patch_common.metrics.dice.mean
+)).
+This does not establish equivalence at individual-pixel or particle
+level. The archived EMPS model provides an in-domain reference
+Dice of #f(g.test_metrics.unet.dice).
 #plot("04_paired_dice", [Paired common-grid Dice for each image. The diagonal represents equal performance.])
-Patch inference wins on #s.overall.paired_dice.patch_wins images, full-image inference wins on #s.overall.paired_dice.full_wins and #s.overall.paired_dice.ties are tied. The median paired difference is positive (0.0143), while its mean is negative. Large full-image advantages in a subset of images outweigh more frequent smaller patch gains.
+Patch inference wins on #s.overall.paired_dice.patch_wins images, full-image inference wins on #s.overall.paired_dice.full_wins and #s.overall.paired_dice.ties are tied. The median paired difference is #f(s.overall.paired_dice.patch_minus_full.median), while its mean is #f(s.overall.paired_dice.patch_minus_full.mean). These statistics distinguish the typical paired difference from the image-weighted average effect.
 == Material and acquisition dependence
 #table(columns: (1fr, 1fr, 1fr, 1fr), table.header([Material], [Images], [Full Dice], [Patch Dice]), ..("Au", "Ag", "CdSe").map(k => (k, str(s.material_counts.at(k)), f(s.by_material.at(k).methods.full_image.metrics.dice.mean), f(s.by_material.at(k).methods.patch_common.metrics.dice.mean))).flatten())
-Au accounts for 88.7% of the evaluation images. Full-image inference performs better on average for Au, while patch inference improves the Ag and CdSe means. CdSe has only eight non-pilot images, all from a pilot-represented group. The results cannot isolate material chemistry from support, contrast, size or acquisition conditions.
+Au accounts for #(calc.round(p1.derived.au_percentage, digits: 1))% of the evaluation images. The method with higher mean Dice for Au is
+#preferred(
+  s.by_material.Au.methods.full_image.metrics.dice.mean,
+  s.by_material.Au.methods.patch_common.metrics.dice.mean
+); for Ag, it is
+#preferred(
+  s.by_material.Ag.methods.full_image.metrics.dice.mean,
+  s.by_material.Ag.methods.patch_common.metrics.dice.mean
+); and for CdSe, it is
+#preferred(
+  s.by_material.CdSe.methods.full_image.metrics.dice.mean,
+  s.by_material.CdSe.methods.patch_common.metrics.dice.mean
+). CdSe has #s.material_counts.CdSe non-pilot images, all from a pilot-represented group. The results cannot isolate material chemistry from support, contrast, size or acquisition conditions.
 #plot("05_group_heatmap", [Mean Dice by folder-based acquisition group. Group heterogeneity is substantial.], w: 100%)
-Patch inference has higher mean Dice in eight of eleven groups. Two Au groups with nominal 10 and 20 nm particles show especially large full-image advantages. Nominal size is confounded with acquisition group and is not a measured particle-level segmentation outcome.
+Patch inference has higher mean Dice in #p1.derived.groups_patch_better of #p1.derived.groups_total groups. Two Au groups with nominal 10 and 20 nm particles show especially large full-image advantages. Nominal size is confounded with acquisition group and is not a measured particle-level segmentation outcome.
 == Aggregation and uncertainty
 #block(breakable: false)[#table(columns: (2fr, 1fr, 1fr), table.header([Averaging convention], [Full Dice], [Patch Dice]), [Equal image weights], [#avg("full_image", "dice")], [#avg("patch_common", "dice")], [Equal material weights], [#f(s.material_macro_average.full_image.dice.mean)], [#f(s.material_macro_average.patch_common.dice.mean)], [Equal folder-group weights], [#f(s.acquisition_group_macro_average.full_image.dice.mean)], [#f(s.acquisition_group_macro_average.patch_common.dice.mean)])]
 #plot("10_averaging", [Ranking depends on whether images, materials or acquisition groups receive equal weight.])
-The material-balanced ranking reverses because the small Ag and CdSe subsets receive the same weight as Au. Group-balanced averaging instead retains a full-image advantage. None of these estimands is universally preferable; the intended deployment distribution should determine the weighting.
+Under image-weighted averaging, the preferred method is
+#preferred(
+  m.full_image.metrics.dice.mean,
+  m.patch_common.metrics.dice.mean
+). Under material-balanced averaging, it is
+#preferred(
+  s.material_macro_average.full_image.dice.mean,
+  s.material_macro_average.patch_common.dice.mean
+), whereas under group-balanced averaging it is
+#preferred(
+  s.acquisition_group_macro_average.full_image.dice.mean,
+  s.acquisition_group_macro_average.patch_common.dice.mean
+). Material-balanced averaging assigns equal weight to each material
+regardless of its sample count. None of these estimands is universally preferable; the intended deployment distribution should determine the weighting.
 
-A paired cluster bootstrap resamples the 11 folder groups with replacement, retaining all images in each sampled group. There are #u.replicates replicates with seed #u.seed. Image-weighted differences use all sampled images, whereas group-balanced differences average sampled group means. The percentile intervals below quantify uncertainty conditional on this grouping scheme.
+A paired cluster bootstrap resamples the #p1.derived.groups_total folder groups with replacement, retaining all images in each sampled group. There are #u.replicates replicates with seed #u.seed. Image-weighted differences use all sampled images, whereas group-balanced differences average sampled group means. The percentile intervals below quantify uncertainty conditional on this grouping scheme.
 #table(columns: (2fr, 1fr, 1.5fr), table.header([Patch minus full Dice], [Estimate], [95% interval]), [Image-weighted], [#f(u.image_weighted_difference)], [#f(u.image_weighted_interval.at(0)) to #f(u.image_weighted_interval.at(1))], [Group-balanced], [#f(u.group_balanced_difference)], [#f(u.group_balanced_interval.at(0)) to #f(u.group_balanced_interval.at(1))])
-Both intervals include zero. The data do not establish superiority or equivalence. Leaving out each group in turn produces negative image-weighted differences (approximately −0.1260 to −0.0226). This supports directional robustness to single-group removal but does not establish statistical significance. With only eleven proxy groups, the bootstrap has limited inferential scope.
+#(if (
+  u.image_weighted_interval.at(0) <= 0 and
+  u.image_weighted_interval.at(1) >= 0 and
+  u.group_balanced_interval.at(0) <= 0 and
+  u.group_balanced_interval.at(1) >= 0
+) [
+  Both intervals include zero. The data do not establish
+  superiority or equivalence.
+] else [
+  The intervals should be interpreted separately under
+  their respective weighting conventions and grouping assumptions.
+]) Leaving out each group in turn produces image-weighted
+differences ranging from #f(p1.derived.logo_min) to
+#f(p1.derived.logo_max).
+#(if p1.derived.logo_max < 0 or p1.derived.logo_min > 0 [
+  The direction is robust to single-group removal, but this
+  does not establish statistical significance.
+] else [
+  The direction is not uniformly robust to single-group removal.
+]) With #p1.derived.groups_total proxy groups, the bootstrap has limited inferential scope.
 == Foreground prediction bias and computational cost
 #plot("11_foreground_bias", [Mean reference and predicted foreground fractions on the common grid.])
-Reference foreground occupies about 4.75% of common-grid pixels on average. Full-image prediction occupies about 0.66%, whereas patch prediction occupies 42.88%. Full-image inference therefore tends toward underprediction and patch inference toward overprediction. Full-image precision is high conditional on nonempty predictions, but 172 images have no predicted foreground. Patch inference reduces empty predictions to three on the common grid but introduces extensive false positives. This trade-off explains why higher recall does not guarantee higher Dice.
+Reference foreground occupies about
+#(calc.round(100 * m.full_image.metrics.true_foreground_fraction.mean, digits: 2))%
+of common-grid pixels on average. Full-image prediction occupies about
+#(calc.round(100 * m.full_image.metrics.predicted_foreground_fraction.mean, digits: 2))%,
+whereas patch prediction occupies
+#(calc.round(100 * m.patch_common.metrics.predicted_foreground_fraction.mean, digits: 2))%. The mean foreground coverage indicates
+#bias(
+  m.full_image.metrics.predicted_foreground_fraction.mean,
+  m.full_image.metrics.true_foreground_fraction.mean
+) for full-image inference and
+#bias(
+  m.patch_common.metrics.predicted_foreground_fraction.mean,
+  m.patch_common.metrics.true_foreground_fraction.mean
+) for patch inference. Full-image mean precision is #avg("full_image", "precision") conditional on nonempty predictions, and #m.full_image.empty_predictions images have no predicted foreground. Patch inference produces #m.patch_common.empty_predictions empty predictions on the common grid. This trade-off explains why higher recall does not guarantee higher Dice.
 
-The combined CPU evaluation processed 367758 patches. Recorded mean inference times were approximately 0.030 seconds for full-image and 10.78 seconds for patch inference per image, about 356 times higher for patch inference in this environment. These are implementation-specific timings, not hardware-independent benchmarks.
+The combined CPU evaluation processed
+#p1.derived.total_patches patches.
+Recorded mean inference times were approximately
+#(calc.round(p1.runtime.full_image_seconds.mean, digits: 3))
+seconds for full-image and
+#(calc.round(p1.runtime.patch_seconds.mean, digits: 2))
+seconds for patch inference per image, a patch-to-full-image
+runtime ratio of approximately
+#(calc.round(p1.derived.patch_runtime_ratio, digits: 0))
+in this environment. These are implementation-specific timings, not hardware-independent benchmarks.
 = Qualitative analysis
 Six diagnostic examples were selected from 32 available comparisons to illustrate distinct failure and success modes. Two contrasting Au examples are shown here; four additional examples appear in the appendix. They are intentionally selected and are not a statistically representative sample.
 #figure(image(q + "07_Au_comparison.png", width: 72%), caption: [Au: strong full-image localization; patch inference provides a contrasting local-scale prediction.])
@@ -539,7 +648,7 @@ The selected model achieved mean Dice #f(r.test_metrics.unet.dice) and mean IoU 
 #figure(image(q + "31_CdSe_comparison.png", width: 72%), caption: [CdSe: partial particle localization with patch inference; incomplete recovery remains.])
 #plot("03_dice_distribution", [Distribution of per-image Dice. The mean and median describe different aspects of a strongly heterogeneous distribution.])
 #plot("02_material_dice", [Material-specific common-grid Dice. Sample counts differ substantially across materials.])
-#plot("07_precision_recall", [Mean precision and recall. Precision excludes empty predictions: 226 full-image and 395 common-grid patch images contribute.])
+#plot("07_precision_recall", [Mean precision and recall. Precision excludes empty predictions: #m.full_image.metrics.precision.n full-image and #m.patch_common.metrics.precision.n common-grid patch images contribute.])
 #plot("08_failures", [Empty predictions and zero-overlap failures.])
 #plot("09_pilot_heldout", [Pilot and non-pilot performance. Pilot selection did not guarantee improvement on the larger evaluation population.])
 #mdplot("fig03_dice_distributions",

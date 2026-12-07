@@ -1,0 +1,204 @@
+{
+  "dataset": "EMPS",
+  "training_records": 366,
+  "fit_records": 292,
+  "validation_records": 74,
+  "held_out_test_records": 99,
+  "seed": 42,
+  "epochs": 30,
+  "best_epoch": 30,
+  "device": "cpu",
+  "loss": "BCE + soft Dice",
+  "prediction_threshold": 0.34,
+  "validation_threshold_dice": {
+    "0.3": 0.6107914015228447,
+    "0.32": 0.6112378202853066,
+    "0.34": 0.6118044475691045,
+    "0.36": 0.6115682212045945,
+    "0.38": 0.6107360362539234,
+    "0.4": 0.6103326755823556,
+    "0.42": 0.6094288055607331,
+    "0.44": 0.6086074924585236,
+    "0.46": 0.607316073944567,
+    "0.48": 0.6059501796197094,
+    "0.5": 0.6044347860911559,
+    "0.52": 0.6025165587647262,
+    "0.54": 0.6004454919155666,
+    "0.56": 0.5980605092532123,
+    "0.58": 0.5953565627733457,
+    "0.6": 0.5918518340659109
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.3357390326422613,
+      "validation_loss": 1.3269118905067443
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.3318188802616016,
+      "validation_loss": 1.2934269666671754
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.290891785879393,
+      "validation_loss": 1.2662707448005677
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.2716047151668652,
+      "validation_loss": 1.266140455007553
+    },
+    {
+      "epoch": 5,
+      "train_loss": 1.2686129260707546,
+      "validation_loss": 1.2497913360595703
+    },
+    {
+      "epoch": 6,
+      "train_loss": 1.2652869031235978,
+      "validation_loss": 1.2327162444591522
+    },
+    {
+      "epoch": 7,
+      "train_loss": 1.223494566775657,
+      "validation_loss": 1.464363205432892
+    },
+    {
+      "epoch": 8,
+      "train_loss": 1.2434531901333783,
+      "validation_loss": 1.2369935274124146
+    },
+    {
+      "epoch": 9,
+      "train_loss": 1.260801962904028,
+      "validation_loss": 1.3121525049209595
+    },
+    {
+      "epoch": 10,
+      "train_loss": 1.2858245082803674,
+      "validation_loss": 1.2420806765556336
+    },
+    {
+      "epoch": 11,
+      "train_loss": 1.2691743309433396,
+      "validation_loss": 1.246697235107422
+    },
+    {
+      "epoch": 12,
+      "train_loss": 1.2325296949695896,
+      "validation_loss": 1.2624112606048583
+    },
+    {
+      "epoch": 13,
+      "train_loss": 1.2093668273977332,
+      "validation_loss": 1.2384667813777923
+    },
+    {
+      "epoch": 14,
+      "train_loss": 1.2226693404687416,
+      "validation_loss": 1.2367121875286102
+    },
+    {
+      "epoch": 15,
+      "train_loss": 1.2061922840169959,
+      "validation_loss": 1.2165087401866912
+    },
+    {
+      "epoch": 16,
+      "train_loss": 1.185504151357187,
+      "validation_loss": 1.2149344205856323
+    },
+    {
+      "epoch": 17,
+      "train_loss": 1.1739705204963684,
+      "validation_loss": 1.2194191753864287
+    },
+    {
+      "epoch": 18,
+      "train_loss": 1.1859962183075983,
+      "validation_loss": 1.2197581231594086
+    },
+    {
+      "epoch": 19,
+      "train_loss": 1.1833533209723395,
+      "validation_loss": 1.2279941320419312
+    },
+    {
+      "epoch": 20,
+      "train_loss": 1.1696492014704525,
+      "validation_loss": 1.2171764850616456
+    },
+    {
+      "epoch": 21,
+      "train_loss": 1.1608978316590592,
+      "validation_loss": 1.2063897550106049
+    },
+    {
+      "epoch": 22,
+      "train_loss": 1.1505801419954043,
+      "validation_loss": 1.15786754488945
+    },
+    {
+      "epoch": 23,
+      "train_loss": 1.1063606287982013,
+      "validation_loss": 1.158563208580017
+    },
+    {
+      "epoch": 24,
+      "train_loss": 1.104344983358641,
+      "validation_loss": 1.1336728990077973
+    },
+    {
+      "epoch": 25,
+      "train_loss": 1.1059845283224776,
+      "validation_loss": 1.1521416008472443
+    },
+    {
+      "epoch": 26,
+      "train_loss": 1.0826414823532104,
+      "validation_loss": 1.1203856587409973
+    },
+    {
+      "epoch": 27,
+      "train_loss": 1.0348352870425663,
+      "validation_loss": 1.0820626258850097
+    },
+    {
+      "epoch": 28,
+      "train_loss": 1.0241835745605263,
+      "validation_loss": 1.0790234804153442
+    },
+    {
+      "epoch": 29,
+      "train_loss": 1.0164306260444023,
+      "validation_loss": 1.0814594149589538
+    },
+    {
+      "epoch": 30,
+      "train_loss": 0.981708740865862,
+      "validation_loss": 1.0207983911037446
+    }
+  ],
+  "test_metrics": {
+    "unet": {
+      "dice": 0.6172950127172475,
+      "iou": 0.4746473228832789
+    },
+    "negative_all_background": {
+      "dice": 0.0,
+      "iou": 0.0
+    },
+    "classical_otsu_comparator": {
+      "dice": 0.2978579896806924,
+      "iou": 0.23381381558151296
+    }
+  },
+  "notes": [
+    "Held-out test labels used only for final evaluation, not model or threshold selection.",
+    "Best checkpoint selected by validation loss; threshold selected by validation Dice.",
+    "Otsu is a classical comparator, not a guaranteed positive upper bound.",
+    "Only EMPS images have verified supervised masks in this workflow.",
+    "Fold 0 of training data used for validation; remaining four folds used for fitting."
+  ]
+}

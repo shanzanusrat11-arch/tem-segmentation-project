@@ -408,3 +408,68 @@ The historical archived training script contains a legacy
 hardcoded 30-epoch report conclusion. It is retained
 unchanged for provenance and is not used to generate the
 final scientific report.
+
+## Final integrated workflow verification
+
+The final revision integrates Phase I and Phase II statistical
+analysis, figure generation, and dynamic Typst reporting into
+the default `just` workflow.
+
+### Dynamic reporting
+
+- `analysis/build_phase1_report_data.py` generates
+  `artifacts/phase1_report_data.json` from archived CPU and GPU
+  results, pilot experiments, HRTEM evaluation statistics,
+  uncertainty estimates, and runtime measurements.
+- `analysis/build_report_data.py` generates
+  `artifacts/report_data.json` from Phase II evaluation,
+  training, and statistical analysis artifacts.
+- `report.typ` consumes these machine-readable results to
+  generate numerical tables, performance comparisons,
+  data-dependent interpretations, and the conclusion.
+- The original 30-epoch CPU results are preserved in
+  `experiments/cpu_30_epochs_checkpoint/artifacts/results.json`.
+  This directory contains historical metrics, not model weights.
+
+### Verified execution
+
+The updated workflow was tested on December 7, 2026,
+using Apple Silicon and Podman with cached datasets.
+
+| Command | Runtime | Exit status |
+|---|---:|---:|
+| `just` | 4 min 02.70 sec | 0 |
+| `just reproduce` | 1 min 49.21 sec | 0 |
+
+Both commands regenerated the statistical analysis, figures,
+dynamic reporting JSON files, and their respective PDF reports.
+
+All 24 archived model checkpoint and pretrained weight files
+passed SHA-256 integrity checks before and after reproduction.
+
+A synthetic reporting-layer test also verified successful
+Typst compilation with modified reporting JSON inputs.
+The authentic JSON was subsequently restored and its original
+SHA-256 checksum verified. Synthetic results are not included
+in the scientific submission.
+
+### Reproducibility scope
+
+The default workflow performs live CPU-based EMPS training
+and regenerates Phase I and Phase II analysis from archived
+evaluation artifacts. It does not retrain every historical
+GPU model or rerun all historical inference experiments.
+
+Historical GPU training and evaluation scripts, model
+checkpoints, configurations, and evaluation artifacts are
+provided separately.
+
+The archived reproduction workflow reconstructs the archived
+EMPS prediction examples and regenerates the research report.
+
+Fresh uncached dataset retrieval, complete historical GPU
+retraining, and cross-platform reproducibility were not
+verified during this final test.
+
+Regenerated figures may differ at the byte level because of
+rendering metadata and plotting environment differences.
