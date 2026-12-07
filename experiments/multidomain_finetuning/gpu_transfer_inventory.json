@@ -1,0 +1,3553 @@
+{
+  "schema_version": 1,
+  "total_files": 709,
+  "total_bytes": 24050687785,
+  "total_gib": 22.39894846919924,
+  "files": [
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_01.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_02.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_03.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_04.dm3",
+      "bytes": 67715151
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_05.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_06.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2670e_0p1596s_01.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2800e_0p1596s_01.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_01.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_02.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_03.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_04.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_05.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_06.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_07.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_01.dm3",
+      "bytes": 67715076
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_02.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_03.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_04.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_05.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_06.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_07.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_08.dm3",
+      "bytes": 67715092
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_01.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_02.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_03.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_04.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_05.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_06.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_07.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_01.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_02.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_03.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_04.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_05.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_06.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_07.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_08.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_09.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_10.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_11.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_12.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_13.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_14.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_15.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_01.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_02.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_03.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_04.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_05.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_06.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_07.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_08.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_09.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_10.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_11.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_12.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_13.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_14.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_15.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_16.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_01.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_02.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_03.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_04.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_05.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_06.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_07.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_08.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_09.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_10.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_11.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_12.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_13.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_14.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_15.dm3",
+      "bytes": 67715071
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1770e_0p1596s_01.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1770e_0p1596s_02.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1770e_0p1596s_03.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1770e_0p1596s_04.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_01.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_02.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_03.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_04.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_05.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_06.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_07.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_08.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_09.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_10.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_11.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_12.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_13.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_14.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_15.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_16.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_17.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_01.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_02.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_03.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_04.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_05.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_06.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_07.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_08.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_09.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_10.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_11.dm3",
+      "bytes": 67715403
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_12.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_13.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_14.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_15.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_16.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_17.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_18.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_19.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_20.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_01.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_02.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_03.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_04.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_05.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_06.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_07.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_08.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_09.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_10.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_11.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_12.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_13.dm3",
+      "bytes": 67715417
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_14.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_01.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_02.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_03.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_04.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_05.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_06.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_07.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_08.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_09.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_01.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_02.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_03.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_04.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_05.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_06.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_07.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_08.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_09.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_10.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_01.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_02.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_03.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_04.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_05.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_06.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_07.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_08.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_09.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_10.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_11.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_12.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_13.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_14.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_15.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_01.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_02.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_03.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_04.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_05.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_06.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_07.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_08.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_09.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_10.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_11.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_12.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_13.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_14.dm3",
+      "bytes": 67715478
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_15.dm3",
+      "bytes": 67715419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_01.dm3",
+      "bytes": 17383771
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_02.dm3",
+      "bytes": 17383771
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_03.dm3",
+      "bytes": 17383771
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_04.dm3",
+      "bytes": 17383771
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_05.dm3",
+      "bytes": 17383771
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_06.dm3",
+      "bytes": 17383783
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_07.dm3",
+      "bytes": 17383783
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_08.dm3",
+      "bytes": 17383783
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_09.dm3",
+      "bytes": 17383783
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_10.dm3",
+      "bytes": 17383783
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_11.dm3",
+      "bytes": 17383842
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_12.dm3",
+      "bytes": 17383783
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_13.dm3",
+      "bytes": 17383842
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_14.dm3",
+      "bytes": 17383783
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_15.dm3",
+      "bytes": 17383842
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_16.dm3",
+      "bytes": 17383783
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_17.dm3",
+      "bytes": 17383783
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_18.dm3",
+      "bytes": 17383842
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_19.dm3",
+      "bytes": 17383783
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_20.dm3",
+      "bytes": 17383783
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_01.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_02.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_03.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_04.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_05.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_06.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_07.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_08.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_09.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_10.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_11.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_12.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_13.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_14.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_15.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_16.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_01.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_02.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_03.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_04.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_05.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_06.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_07.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_08.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_09.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_10.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_11.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_12.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_13.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_14.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_15.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_16.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_17.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_01.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_02.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_03.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_04.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_05.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_06.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_07.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_08.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_09.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_10.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_11.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_12.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_13.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_14.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_15.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_16.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_17.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_01.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_02.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_03.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_04.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_05.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_06.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_07.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_08.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_09.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_10.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_11.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_12.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_13.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_14.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_15.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_16.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_17.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_18.dm3",
+      "bytes": 67715476
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_160kx_1310e_0p3192s_01.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_160kx_1310e_0p3192s_02.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_160kx_1310e_0p3192s_03.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_01.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_02.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_03.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_04.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_05.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_06.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_07.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_08.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_09.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_10.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_11.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_01.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_02.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_03.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_04.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_05.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_06.dm3",
+      "bytes": 67715524
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_07.dm3",
+      "bytes": 67715524
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_08.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_09.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_10.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_11.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_12.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_01.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_02.dm3",
+      "bytes": 67715524
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_03.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_04.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_05.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_06.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_07.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_08.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_09.dm3",
+      "bytes": 67715524
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_10.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_11.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_12.dm3",
+      "bytes": 67715524
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_13.dm3",
+      "bytes": 67715465
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_14.dm3",
+      "bytes": 67715524
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_01.dm3",
+      "bytes": 67715376
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_02.dm3",
+      "bytes": 67715376
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_03.dm3",
+      "bytes": 67715376
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_04.dm3",
+      "bytes": 67715376
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_05.dm3",
+      "bytes": 67715376
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_06.dm3",
+      "bytes": 67715376
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_07.dm3",
+      "bytes": 67715376
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_08.dm3",
+      "bytes": 67715376
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_09.dm3",
+      "bytes": 67715376
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_10.dm3",
+      "bytes": 67715376
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_11.dm3",
+      "bytes": 67715376
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_12.dm3",
+      "bytes": 67715376
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_02.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_03.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_04.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_05.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_06.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_07.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_08.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_09.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_10.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_11.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_12.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_13.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_14.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_15.dm3",
+      "bytes": 67715551
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_01.dm3",
+      "bytes": 67716666
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_02.dm3",
+      "bytes": 67716666
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_03.dm3",
+      "bytes": 67716666
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_04.dm3",
+      "bytes": 67716666
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_05.dm3",
+      "bytes": 67716666
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_06.dm3",
+      "bytes": 67716666
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_07.dm3",
+      "bytes": 67716666
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_08.dm3",
+      "bytes": 67716625
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_09.dm3",
+      "bytes": 67716625
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_10.dm3",
+      "bytes": 67716684
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/images/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_11.dm3",
+      "bytes": 67716625
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_01_label.png",
+      "bytes": 19299
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_02_label.png",
+      "bytes": 19232
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_03_label.png",
+      "bytes": 22246
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_04_label.png",
+      "bytes": 19160
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_05_label.png",
+      "bytes": 77482
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_205kX_2630e_0p1596s_06_label.png",
+      "bytes": 55743
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2670e_0p1596s_01_label.png",
+      "bytes": 17419
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2800e_0p1596s_01_label.png",
+      "bytes": 62068
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_01_label.png",
+      "bytes": 23734
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_02_label.png",
+      "bytes": 17138
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_03_label.png",
+      "bytes": 19887
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_04_label.png",
+      "bytes": 18049
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_05_label.png",
+      "bytes": 19894
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_06_label.png",
+      "bytes": 18057
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_260kX_2820e_0p1596s_07_label.png",
+      "bytes": 19750
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_01_label.png",
+      "bytes": 41441
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_02_label.png",
+      "bytes": 54802
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_03_label.png",
+      "bytes": 59348
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_04_label.png",
+      "bytes": 18449
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_05_label.png",
+      "bytes": 38411
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_06_label.png",
+      "bytes": 56053
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_07_label.png",
+      "bytes": 52177
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_08_26 5nm Au nanoparticles on C/Ultrathin Carbon/Au_UTC_330kX_2650e_0p1596s_08_label.png",
+      "bytes": 17745
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_01_label.png",
+      "bytes": 22359
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_02_label.png",
+      "bytes": 24859
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_03_label.png",
+      "bytes": 27396
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_04_label.png",
+      "bytes": 24114
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_05_label.png",
+      "bytes": 20542
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_06_label.png",
+      "bytes": 31720
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_160kX_1800e_0p1596s_07_label.png",
+      "bytes": 25833
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_01_label.png",
+      "bytes": 23322
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_02_label.png",
+      "bytes": 28152
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_03_label.png",
+      "bytes": 19334
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_04_label.png",
+      "bytes": 26140
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_05_label.png",
+      "bytes": 19521
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_06_label.png",
+      "bytes": 22113
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_07_label.png",
+      "bytes": 26741
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_08_label.png",
+      "bytes": 21766
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_09_label.png",
+      "bytes": 24310
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_10_label.png",
+      "bytes": 19909
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_11_label.png",
+      "bytes": 22037
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_12_label.png",
+      "bytes": 20875
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_13_label.png",
+      "bytes": 23279
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_14_label.png",
+      "bytes": 25933
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_205kX_2640e_0p1596s_15_label.png",
+      "bytes": 30596
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_01_label.png",
+      "bytes": 19120
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_02_label.png",
+      "bytes": 22958
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_03_label.png",
+      "bytes": 19713
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_04_label.png",
+      "bytes": 21001
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_05_label.png",
+      "bytes": 26796
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_06_label.png",
+      "bytes": 25354
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_07_label.png",
+      "bytes": 20924
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_08_label.png",
+      "bytes": 20310
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_09_label.png",
+      "bytes": 23093
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_10_label.png",
+      "bytes": 21934
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_11_label.png",
+      "bytes": 19935
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_12_label.png",
+      "bytes": 22863
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_13_label.png",
+      "bytes": 20315
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_14_label.png",
+      "bytes": 22632
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_15_label.png",
+      "bytes": 21282
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_260kX_2840e_0p1596s_16_label.png",
+      "bytes": 27348
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_01_label.png",
+      "bytes": 22276
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_02_label.png",
+      "bytes": 23421
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_03_label.png",
+      "bytes": 23537
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_04_label.png",
+      "bytes": 21536
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_05_label.png",
+      "bytes": 21240
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_06_label.png",
+      "bytes": 22554
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_07_label.png",
+      "bytes": 21556
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_08_label.png",
+      "bytes": 20225
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_09_label.png",
+      "bytes": 21799
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_10_label.png",
+      "bytes": 22458
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_11_label.png",
+      "bytes": 22611
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_12_label.png",
+      "bytes": 19654
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_13_label.png",
+      "bytes": 19607
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_14_label.png",
+      "bytes": 20675
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_09_02 10nm Au nanoparticles on UT C/20210902_Au_330kX_2660e_0p1596s_15_label.png",
+      "bytes": 24502
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1770e_0p1596s_01_label.png",
+      "bytes": 22831
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1770e_0p1596s_02_label.png",
+      "bytes": 17751
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1770e_0p1596s_03_label.png",
+      "bytes": 81041
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1770e_0p1596s_04_label.png",
+      "bytes": 17343
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_01_label.png",
+      "bytes": 17117
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_02_label.png",
+      "bytes": 17321
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_03_label.png",
+      "bytes": 18636
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_04_label.png",
+      "bytes": 18232
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_05_label.png",
+      "bytes": 17741
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_06_label.png",
+      "bytes": 17887
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_07_label.png",
+      "bytes": 18460
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_08_label.png",
+      "bytes": 18205
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_09_label.png",
+      "bytes": 18535
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_10_label.png",
+      "bytes": 18866
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_11_label.png",
+      "bytes": 38148
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_12_label.png",
+      "bytes": 22581
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_13_label.png",
+      "bytes": 22591
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_14_label.png",
+      "bytes": 27306
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_15_label.png",
+      "bytes": 20252
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_16_label.png",
+      "bytes": 19840
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2630e_0p1596s_17_label.png",
+      "bytes": 94265
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_01_label.png",
+      "bytes": 18512
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_02_label.png",
+      "bytes": 18078
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_03_label.png",
+      "bytes": 20705
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_04_label.png",
+      "bytes": 21427
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_05_label.png",
+      "bytes": 20067
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_06_label.png",
+      "bytes": 19712
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_07_label.png",
+      "bytes": 20916
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_08_label.png",
+      "bytes": 19659
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_09_label.png",
+      "bytes": 24770
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_10_label.png",
+      "bytes": 22491
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_11_label.png",
+      "bytes": 22973
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_12_label.png",
+      "bytes": 22359
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_13_label.png",
+      "bytes": 24021
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_14_label.png",
+      "bytes": 24512
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_15_label.png",
+      "bytes": 25211
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_16_label.png",
+      "bytes": 25800
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_17_label.png",
+      "bytes": 24561
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_18_label.png",
+      "bytes": 19927
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_19_label.png",
+      "bytes": 21693
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2760e_0p1596s_20_label.png",
+      "bytes": 35953
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_01_label.png",
+      "bytes": 62813
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_02_label.png",
+      "bytes": 44308
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_03_label.png",
+      "bytes": 22190
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_04_label.png",
+      "bytes": 21084
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_05_label.png",
+      "bytes": 18005
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_06_label.png",
+      "bytes": 19534
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_07_label.png",
+      "bytes": 20532
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_08_label.png",
+      "bytes": 18200
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_09_label.png",
+      "bytes": 68134
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_10_label.png",
+      "bytes": 95412
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_11_label.png",
+      "bytes": 102858
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_12_label.png",
+      "bytes": 61633
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_13_label.png",
+      "bytes": 84085
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 2p2nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_14_label.png",
+      "bytes": 117015
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_01_label.png",
+      "bytes": 78141
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_02_label.png",
+      "bytes": 64517
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_03_label.png",
+      "bytes": 32026
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_04_label.png",
+      "bytes": 71859
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_05_label.png",
+      "bytes": 32000
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_06_label.png",
+      "bytes": 52880
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_07_label.png",
+      "bytes": 61833
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_08_label.png",
+      "bytes": 75304
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1330e_0p3192s_09_label.png",
+      "bytes": 69595
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_01_label.png",
+      "bytes": 39236
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_02_label.png",
+      "bytes": 37118
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_03_label.png",
+      "bytes": 37347
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_04_label.png",
+      "bytes": 44608
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_05_label.png",
+      "bytes": 52278
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_06_label.png",
+      "bytes": 45587
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_07_label.png",
+      "bytes": 50339
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_08_label.png",
+      "bytes": 39832
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_09_label.png",
+      "bytes": 52814
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_260kx_2820e_0p1596s_10_label.png",
+      "bytes": 36483
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_01_label.png",
+      "bytes": 21392
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_02_label.png",
+      "bytes": 22660
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_03_label.png",
+      "bytes": 28445
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_04_label.png",
+      "bytes": 26260
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_05_label.png",
+      "bytes": 34130
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_06_label.png",
+      "bytes": 32304
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_07_label.png",
+      "bytes": 22698
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_08_label.png",
+      "bytes": 66687
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_09_label.png",
+      "bytes": 78630
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_10_label.png",
+      "bytes": 75289
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_11_label.png",
+      "bytes": 22183
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_12_label.png",
+      "bytes": 21416
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_13_label.png",
+      "bytes": 23085
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_14_label.png",
+      "bytes": 25925
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2630e_0p3192s_15_label.png",
+      "bytes": 22995
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_01_label.png",
+      "bytes": 39040
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_02_label.png",
+      "bytes": 25915
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_03_label.png",
+      "bytes": 41196
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_04_label.png",
+      "bytes": 23963
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_05_label.png",
+      "bytes": 28000
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_06_label.png",
+      "bytes": 32602
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_07_label.png",
+      "bytes": 56386
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_08_label.png",
+      "bytes": 32247
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_09_label.png",
+      "bytes": 27140
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_10_label.png",
+      "bytes": 25758
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_11_label.png",
+      "bytes": 35294
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_12_label.png",
+      "bytes": 33259
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_13_label.png",
+      "bytes": 25627
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_14_label.png",
+      "bytes": 30529
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_15_label.png",
+      "bytes": 38584
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_01_label.png",
+      "bytes": 9477
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_02_label.png",
+      "bytes": 17525
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_03_label.png",
+      "bytes": 7332
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_04_label.png",
+      "bytes": 10693
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_05_label.png",
+      "bytes": 6789
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_06_label.png",
+      "bytes": 8655
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_07_label.png",
+      "bytes": 8376
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_08_label.png",
+      "bytes": 34940
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_09_label.png",
+      "bytes": 23648
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_10_label.png",
+      "bytes": 7848
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_11_label.png",
+      "bytes": 9206
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_12_label.png",
+      "bytes": 10693
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_13_label.png",
+      "bytes": 9020
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_14_label.png",
+      "bytes": 9255
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_15_label.png",
+      "bytes": 7744
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_16_label.png",
+      "bytes": 10837
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_17_label.png",
+      "bytes": 11114
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_18_label.png",
+      "bytes": 11781
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_19_label.png",
+      "bytes": 11461
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_10_06 5nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_2k_20_label.png",
+      "bytes": 21325
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_01_label.png",
+      "bytes": 25241
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_02_label.png",
+      "bytes": 38205
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_03_label.png",
+      "bytes": 28357
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_04_label.png",
+      "bytes": 28259
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_05_label.png",
+      "bytes": 28513
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_06_label.png",
+      "bytes": 23817
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_07_label.png",
+      "bytes": 23215
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_08_label.png",
+      "bytes": 21269
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_09_label.png",
+      "bytes": 23775
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_10_label.png",
+      "bytes": 26284
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_11_label.png",
+      "bytes": 31910
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_12_label.png",
+      "bytes": 28289
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_13_label.png",
+      "bytes": 24112
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_14_label.png",
+      "bytes": 23538
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_15_label.png",
+      "bytes": 30791
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_16_label.png",
+      "bytes": 38727
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_01_label.png",
+      "bytes": 26589
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_02_label.png",
+      "bytes": 17638
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_03_label.png",
+      "bytes": 22887
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_04_label.png",
+      "bytes": 22639
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_05_label.png",
+      "bytes": 25763
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_06_label.png",
+      "bytes": 19112
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_07_label.png",
+      "bytes": 21634
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_08_label.png",
+      "bytes": 25063
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_09_label.png",
+      "bytes": 19890
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_10_label.png",
+      "bytes": 20057
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_11_label.png",
+      "bytes": 21449
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_12_label.png",
+      "bytes": 21548
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_13_label.png",
+      "bytes": 23477
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_14_label.png",
+      "bytes": 23260
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_15_label.png",
+      "bytes": 26622
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_16_label.png",
+      "bytes": 20061
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_205kx_2630e_0p1596s_17_label.png",
+      "bytes": 25207
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_01_label.png",
+      "bytes": 22318
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_02_label.png",
+      "bytes": 24997
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_03_label.png",
+      "bytes": 23778
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_04_label.png",
+      "bytes": 23739
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_05_label.png",
+      "bytes": 23149
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_06_label.png",
+      "bytes": 19101
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_07_label.png",
+      "bytes": 20938
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_08_label.png",
+      "bytes": 23687
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_09_label.png",
+      "bytes": 33831
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_10_label.png",
+      "bytes": 22566
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_11_label.png",
+      "bytes": 24628
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_12_label.png",
+      "bytes": 20701
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_13_label.png",
+      "bytes": 22623
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_14_label.png",
+      "bytes": 28214
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_15_label.png",
+      "bytes": 25609
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_16_label.png",
+      "bytes": 25689
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_260kx_2770e_0p1596s_17_label.png",
+      "bytes": 35516
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_01_label.png",
+      "bytes": 23974
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_02_label.png",
+      "bytes": 26647
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_03_label.png",
+      "bytes": 26830
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_04_label.png",
+      "bytes": 23231
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_05_label.png",
+      "bytes": 21749
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_06_label.png",
+      "bytes": 32443
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_07_label.png",
+      "bytes": 23280
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_08_label.png",
+      "bytes": 26368
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_09_label.png",
+      "bytes": 21405
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_10_label.png",
+      "bytes": 23350
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_11_label.png",
+      "bytes": 29089
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_12_label.png",
+      "bytes": 20914
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_13_label.png",
+      "bytes": 20980
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_14_label.png",
+      "bytes": 25265
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_15_label.png",
+      "bytes": 24883
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_16_label.png",
+      "bytes": 29080
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_17_label.png",
+      "bytes": 23248
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_330kx_2650e_0p1596s_18_label.png",
+      "bytes": 27105
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_160kx_1310e_0p3192s_01_label.png",
+      "bytes": 94030
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_160kx_1310e_0p3192s_02_label.png",
+      "bytes": 146545
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_160kx_1310e_0p3192s_03_label.png",
+      "bytes": 143779
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_01_label.png",
+      "bytes": 29912
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_02_label.png",
+      "bytes": 26065
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_03_label.png",
+      "bytes": 29227
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_04_label.png",
+      "bytes": 36198
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_05_label.png",
+      "bytes": 35184
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_06_label.png",
+      "bytes": 27698
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_07_label.png",
+      "bytes": 35164
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_08_label.png",
+      "bytes": 37965
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_09_label.png",
+      "bytes": 23320
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_10_label.png",
+      "bytes": 25000
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_205kx_2630e_0p1596s_11_label.png",
+      "bytes": 19779
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_01_label.png",
+      "bytes": 40252
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_02_label.png",
+      "bytes": 32514
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_03_label.png",
+      "bytes": 30909
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_04_label.png",
+      "bytes": 30772
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_05_label.png",
+      "bytes": 38818
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_06_label.png",
+      "bytes": 33458
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_07_label.png",
+      "bytes": 28512
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_08_label.png",
+      "bytes": 30687
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_09_label.png",
+      "bytes": 31664
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_10_label.png",
+      "bytes": 29183
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_11_label.png",
+      "bytes": 26509
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_260kx_2800e_0p1596s_12_label.png",
+      "bytes": 40054
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_01_label.png",
+      "bytes": 34482
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_02_label.png",
+      "bytes": 46697
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_03_label.png",
+      "bytes": 55907
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_04_label.png",
+      "bytes": 30505
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_05_label.png",
+      "bytes": 28909
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_06_label.png",
+      "bytes": 36982
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_07_label.png",
+      "bytes": 35120
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_08_label.png",
+      "bytes": 24961
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_09_label.png",
+      "bytes": 24611
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_10_label.png",
+      "bytes": 27271
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_11_label.png",
+      "bytes": 27055
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_12_label.png",
+      "bytes": 36642
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_13_label.png",
+      "bytes": 39549
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_02_02 5nm Ag nanoparticles on UTC/20220202_Ag_UTC_330kx_2650e_0p1596s_14_label.png",
+      "bytes": 94267
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_01_label.png",
+      "bytes": 23864
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_02_label.png",
+      "bytes": 47079
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_03_label.png",
+      "bytes": 40260
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_04_label.png",
+      "bytes": 48099
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_05_label.png",
+      "bytes": 53702
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_06_label.png",
+      "bytes": 28274
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_07_label.png",
+      "bytes": 25152
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_08_label.png",
+      "bytes": 21432
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_09_label.png",
+      "bytes": 28323
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_10_label.png",
+      "bytes": 39515
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_11_label.png",
+      "bytes": 36177
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_10_25 5nm Au nanoparticles on UTC/20221025_Au_UTC_330kx_2660e_0p1596s_12_label.png",
+      "bytes": 29714
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_02_label.png",
+      "bytes": 24926
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_03_label.png",
+      "bytes": 23794
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_04_label.png",
+      "bytes": 23487
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_05_label.png",
+      "bytes": 26154
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_06_label.png",
+      "bytes": 23179
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_07_label.png",
+      "bytes": 23685
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_08_label.png",
+      "bytes": 45350
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_09_label.png",
+      "bytes": 22795
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_10_label.png",
+      "bytes": 29364
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_11_label.png",
+      "bytes": 27129
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_12_label.png",
+      "bytes": 25777
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_13_label.png",
+      "bytes": 28245
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_14_label.png",
+      "bytes": 26490
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2022_11_09 5nm Au nanoparticles on UTC/20221109_Au_UTC_330kx_2640e_0p1596s_15_label.png",
+      "bytes": 26394
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_01_label.png",
+      "bytes": 57405
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_02_label.png",
+      "bytes": 67039
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_03_label.png",
+      "bytes": 68824
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_04_label.png",
+      "bytes": 42489
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_05_label.png",
+      "bytes": 38534
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_06_label.png",
+      "bytes": 59311
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_07_label.png",
+      "bytes": 51678
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_08_label.png",
+      "bytes": 39754
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_09_label.png",
+      "bytes": 32612
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_10_label.png",
+      "bytes": 43590
+    },
+    {
+      "category": "HRTEM",
+      "path": "Data/Raw/HRTEM/labels/2023_01_23 5nm CdSe nanoparticles on UTC/20230123_CdSe_UTC_330kx_2640e_0p1596s_11_label.png",
+      "bytes": 27464
+    },
+    {
+      "category": "Co3O4",
+      "path": "Data/Raw/Co3O4/training_images.h5",
+      "bytes": 536872960
+    },
+    {
+      "category": "Co3O4",
+      "path": "Data/Raw/Co3O4/training_labels.h5",
+      "bytes": 1073743872
+    },
+    {
+      "category": "EMPS",
+      "path": "Data/inputs/eval.safetensors",
+      "bytes": 12976852
+    },
+    {
+      "category": "EMPS",
+      "path": "Data/inputs/manifest.json",
+      "bytes": 171740
+    },
+    {
+      "category": "EMPS",
+      "path": "Data/inputs/train.safetensors",
+      "bytes": 47974152
+    },
+    {
+      "category": "Configuration",
+      "path": "experiments/multidomain_finetuning/data_audit.json",
+      "bytes": 2663
+    },
+    {
+      "category": "Configuration",
+      "path": "experiments/multidomain_finetuning/multidomain_manifest.json",
+      "bytes": 648287
+    },
+    {
+      "category": "Configuration",
+      "path": "experiments/multidomain_finetuning/preprocessing_config.json",
+      "bytes": 1215
+    },
+    {
+      "category": "Configuration",
+      "path": "experiments/multidomain_finetuning/sampler_validation.json",
+      "bytes": 859
+    },
+    {
+      "category": "Configuration",
+      "path": "experiments/multidomain_finetuning/sampling_config.json",
+      "bytes": 474
+    },
+    {
+      "category": "Configuration",
+      "path": "experiments/multidomain_finetuning/training_patch_index.json",
+      "bytes": 12269905
+    },
+    {
+      "category": "Source code",
+      "path": "src/emps_control_sampler.py",
+      "bytes": 1908
+    },
+    {
+      "category": "Source code",
+      "path": "src/multidomain_data.py",
+      "bytes": 6008
+    },
+    {
+      "category": "Source code",
+      "path": "src/multidomain_resume.py",
+      "bytes": 2979
+    },
+    {
+      "category": "Source code",
+      "path": "src/multidomain_sampler.py",
+      "bytes": 7235
+    },
+    {
+      "category": "Source code",
+      "path": "src/multidomain_validation.py",
+      "bytes": 5447
+    },
+    {
+      "category": "Source code",
+      "path": "src/train_multidomain.py",
+      "bytes": 13764
+    },
+    {
+      "category": "Source code",
+      "path": "src/train_report.py",
+      "bytes": 9346
+    },
+    {
+      "category": "Checkpoint",
+      "path": "experiments/gpu_100_epochs_checkpoint/artifacts/best_model.pt",
+      "bytes": 125346
+    }
+  ]
+}

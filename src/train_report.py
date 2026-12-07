@@ -30,35 +30,24 @@ class TinyUNet(nn.Module):
         y=self.upb(torch.cat([nn.functional.interpolate(c,size=b.shape[-2:],mode='nearest'),b],1))
         return self.out(self.upa(torch.cat([nn.functional.interpolate(y,size=a.shape[-2:],mode='nearest'),a],1)))
 
-def metrics(pred,true):
-    p=pred.astype(bool).reshape(len(pred),-1); t=true.astype(bool).reshape(len(true),-1)
-    inter=(p&t).sum(1); ps=p.sum(1); ts=t.sum(1)
-    dice=np.where(ps+ts>0,2*inter/np.maximum(ps+ts,1),1.)
-    iou=np.where(ps+ts-inter>0,inter/np.maximum(ps+ts-inter,1),1.)
-    return {'dice':float(dice.mean()),'iou':float(iou.mean())}
-
-def combined_loss(logits, target):
-    """BCE plus soft Dice to discourage all-background predictions."""
-    bce = nn.functional.binary_cross_entropy_with_logits(logits, target)
-    prob = torch.sigmoid(logits)
-    intersection = (prob * target).sum(dim=(1, 2, 3))
-    denominator = prob.sum(dim=(1, 2, 3)) + target.sum(dim=(1, 2, 3))
-    dice_loss = 1 - ((2 * intersection + 1) / (denominator + 1)).mean()
-    return bce + dice_loss
 
 
-def predict_probabilities(model, images, device):
-    model.eval()
-    outputs = []
-    with torch.no_grad():
-        for (batch,) in DataLoader(TensorDataset(torch.from_numpy(images)), batch_size=8):
-            outputs.append(torch.sigmoid(model(batch.to(device))).cpu().numpy())
-    return np.concatenate(outputs)
+
+
+
+
+# Active modular implementations.
+# Legacy class definitions above are retained for
+# compatibility with archived AST-based inference.
+from unet_model import Block, TinyUNet
+from losses import combined_loss
+from segmentation_metrics import metrics
+from segmentation_inference import predict_probabilities
 
 
 def main():
-    train = load_file(str(ROOT / 'data/inputs/train.safetensors'))
-    test = load_file(str(ROOT / 'data/inputs/eval.safetensors'))
+    train = load_file(str(ROOT / 'Data/inputs/train.safetensors'))
+    test = load_file(str(ROOT / 'Data/inputs/eval.safetensors'))
     x = train['images'].astype('float32') / 255.0
     y = (train['masks'] > 0).astype('float32')
     tx = test['images'].astype('float32') / 255.0

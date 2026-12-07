@@ -1,0 +1,12 @@
+{
+  "previous_epoch_limit": 30,
+  "new_epoch_limit": 100,
+  "completed_epochs": 30,
+  "next_epoch": 31,
+  "preserved_best_epoch": 26,
+  "preserved_best_score": 0.46500474027760186,
+  "original_resume_sha256": "d9c080e13ede2ed2134c030695c13d63f72a4ef74d59eadb9a65b12d3cd6d3d8",
+  "extended_resume_sha256": "23d9e34cbbe7cf97d4bf56466158c638e224f109c0749706a6bc6cb10c6d52b1",
+  "only_configuration_change": "epochs",
+  "all_other_checkpoint_contents_verified": true
+}

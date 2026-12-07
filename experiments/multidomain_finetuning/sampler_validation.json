@@ -1,0 +1,43 @@
+{
+  "actual_batches_checked": 8,
+  "actual_samples_checked": 96,
+  "augmentation_alignment": true,
+  "deterministic_sampling": true,
+  "elapsed_seconds": 7.805162640999697,
+  "epoch_0": {
+    "batches": 128,
+    "domain_counts": {
+      "Co3O4": 512,
+      "EMPS": 512,
+      "HRTEM": 512
+    },
+    "hrtem_empty": 256,
+    "hrtem_positive": 256,
+    "samples": 1536,
+    "unique_counts": {
+      "Co3O4": 512,
+      "EMPS": 292,
+      "HRTEM": 512
+    }
+  },
+  "epoch_1": {
+    "batches": 128,
+    "domain_counts": {
+      "Co3O4": 512,
+      "EMPS": 512,
+      "HRTEM": 512
+    },
+    "hrtem_empty": 256,
+    "hrtem_positive": 256,
+    "samples": 1536,
+    "unique_counts": {
+      "Co3O4": 512,
+      "EMPS": 292,
+      "HRTEM": 512
+    }
+  },
+  "epoch_variation": true,
+  "passed": true,
+  "schema_version": 1,
+  "seconds_per_batch": 0.9756453301249621
+}

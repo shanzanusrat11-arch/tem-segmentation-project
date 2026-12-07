@@ -1,0 +1,13 @@
+{
+  "group_id": "HRTEM:2021_10_06 20nm Au nanoparticles on UTC",
+  "height_px": 4096,
+  "image_id": "HRTEM:2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_01.dm3",
+  "image_path": "Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_01.dm3",
+  "label_path": "Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_01_label.png",
+  "label_type": "binary",
+  "material": "Au",
+  "source_dataset": "HRTEM",
+  "source_folder": "2021_10_06 20nm Au nanoparticles on UTC",
+  "split": "test",
+  "width_px": 4096
+}

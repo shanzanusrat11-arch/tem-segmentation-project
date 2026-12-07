@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "patch_size": 256,
+  "training_stride": 256,
+  "samples_per_domain_per_epoch": 512,
+  "samples_per_domain_per_batch": 4,
+  "batch_size": 12,
+  "hrtem_positive_fraction": 0.5,
+  "hrtem_positive_definition": "any_foreground",
+  "augmentation": {
+    "horizontal_flip": true,
+    "vertical_flip": true,
+    "rotation_90": true
+  },
+  "validation": {
+    "augmentation": false,
+    "foreground_balancing": false,
+    "stride": 256
+  }
+}

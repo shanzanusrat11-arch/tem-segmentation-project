@@ -26,12 +26,25 @@ submission: pipeline
 train:
 	python src/train_report.py
 report:
+	python analysis/build_report_data.py
+	test -s artifacts/report_data.json
 	typst compile report.typ report.pdf
 	test -s artifacts/results.json && test -s report.pdf
 reproduce: pipeline
 	python src/check_tensors.py
 	python src/reproduce_archived_predictions.py
+	python analysis/build_report_data.py
+	test -s artifacts/report_data.json
 	typst compile --input mode=archive report.typ report-archived.pdf
 	test -s report-archived.pdf
 hrtem-audit: hrtem
 	python scripts/check_hrtem.py
+
+.PHONY: analyze
+analyze:
+	python experiments/multidomain_finetuning/analysis/analyze_results.py
+	python experiments/multidomain_finetuning/analysis/analyze_uncertainty.py
+	python experiments/multidomain_finetuning/analysis/make_figures.py
+	python experiments/multidomain_finetuning/analysis/make_qualitative_figures.py
+	python analysis/build_report_data.py
+	test -s artifacts/report_data.json

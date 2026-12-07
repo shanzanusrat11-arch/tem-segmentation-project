@@ -1,0 +1,3602 @@
+[
+  {
+    "epoch": 1,
+    "train_loss": 0.9672388988547027,
+    "validation_macro_dice": 0.7744493675242049,
+    "validation_macro_iou": 0.6645087331283421,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8053101810991912,
+        "iou": 0.7185333772233282,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.40905658618823904
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.6445947838171933,
+        "iou": 0.48878447722332663,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03924958846148323
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.8734431376562299,
+        "iou": 0.7862083449383716,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3891505002975464
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 175.466099606012,
+    "epoch_seconds": 220.32997102901572
+  },
+  {
+    "epoch": 2,
+    "train_loss": 0.8403568863868713,
+    "validation_macro_dice": 0.7874268719262435,
+    "validation_macro_iou": 0.6821446104671187,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8190202947757879,
+        "iou": 0.7357696207056235,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.40148637101456924
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.654849255324495,
+        "iou": 0.49974977073678806,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03732240988927729
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.8884110656784479,
+        "iou": 0.810914439958945,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.37706100940704346
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 160.20516125799622,
+    "epoch_seconds": 202.48134925798513
+  },
+  {
+    "epoch": 3,
+    "train_loss": 0.7884492822922766,
+    "validation_macro_dice": 0.8192244897821427,
+    "validation_macro_iou": 0.720954297812812,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.84047623952115,
+        "iou": 0.7632294515465965,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.384266827557538
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7189060822044411,
+        "iou": 0.5726612990977654,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03197766402188469
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.8982911476208368,
+        "iou": 0.8269721427940742,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3627263903617859
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 149.99993288400583,
+    "epoch_seconds": 192.35684284899617
+  },
+  {
+    "epoch": 4,
+    "train_loss": 0.7612822586670518,
+    "validation_macro_dice": 0.8278780558692794,
+    "validation_macro_iou": 0.7335044247452549,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8430176410471696,
+        "iou": 0.7678367136416044,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3983158420872044
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7389167548060039,
+        "iou": 0.5997733803536207,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03144992625012117
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9016997717546644,
+        "iou": 0.8329031802405398,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.36740732192993164
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 146.09628023096593,
+    "epoch_seconds": 188.03193978295894
+  },
+  {
+    "epoch": 5,
+    "train_loss": 0.7285767933353782,
+    "validation_macro_dice": 0.8194307072484724,
+    "validation_macro_iou": 0.7230012508385851,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8512761004693553,
+        "iou": 0.7806850855139389,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3789435721732475
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.707217955245343,
+        "iou": 0.5590693377416449,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03361918119823232
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.8997980660307192,
+        "iou": 0.8292493292601716,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3736380338668823
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 145.75820563099114,
+    "epoch_seconds": 189.23491140798433
+  },
+  {
+    "epoch": 6,
+    "train_loss": 0.6921627279371023,
+    "validation_macro_dice": 0.8619054477952238,
+    "validation_macro_iou": 0.7783110114410662,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8630644584013536,
+        "iou": 0.795811444264027,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37909677866342906
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8128490907583918,
+        "iou": 0.6927431261114255,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.024797752499580383
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9098027942259261,
+        "iou": 0.8463784639477461,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3456496000289917
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 136.8336360899848,
+    "epoch_seconds": 177.01119940297212
+  },
+  {
+    "epoch": 7,
+    "train_loss": 0.6707888110540807,
+    "validation_macro_dice": 0.8450036092996579,
+    "validation_macro_iou": 0.7558845193794781,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8572929127756688,
+        "iou": 0.7855923118838419,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38798357989336996
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7688649705314291,
+        "iou": 0.6372003536577171,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02997537307879504
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9088529445918757,
+        "iou": 0.8448608925968751,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3662682771682739
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 132.73464782803785,
+    "epoch_seconds": 172.01419964199886
+  },
+  {
+    "epoch": 8,
+    "train_loss": 0.6419277221430093,
+    "validation_macro_dice": 0.8606459203468808,
+    "validation_macro_iou": 0.7763462652484882,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8626967778525196,
+        "iou": 0.7940772437393425,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.382082140123522
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8061493813896772,
+        "iou": 0.6829004402263323,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.024427025633699754
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9130916017984455,
+        "iou": 0.8520611117797894,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.34374046325683594
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 131.5926317150006,
+    "epoch_seconds": 170.39511933998438
+  },
+  {
+    "epoch": 9,
+    "train_loss": 0.6246291098650545,
+    "validation_macro_dice": 0.8717472507942808,
+    "validation_macro_iou": 0.7962297557928834,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8589008572055297,
+        "iou": 0.7925767264945757,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3740479752824113
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8416398569142425,
+        "iou": 0.7413548488304412,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.0264085277038462
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.91470103826307,
+        "iou": 0.8547576920536335,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3344768285751343
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 133.788878151041,
+    "epoch_seconds": 173.94870858901413
+  },
+  {
+    "epoch": 10,
+    "train_loss": 0.6027419820893556,
+    "validation_macro_dice": 0.8575762503186554,
+    "validation_macro_iou": 0.7756802543109508,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8648318360413223,
+        "iou": 0.7967376479098492,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38745240907411316
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7936493350104717,
+        "iou": 0.6762332667641886,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03204427747165456
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9142475799041718,
+        "iou": 0.8540698482588143,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.37006813287734985
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 136.17409941199003,
+    "epoch_seconds": 177.95126872399123
+  },
+  {
+    "epoch": 11,
+    "train_loss": 0.5876699874643236,
+    "validation_macro_dice": 0.8667326943508167,
+    "validation_macro_iou": 0.7856921141587074,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8730516637684037,
+        "iou": 0.8068566784347275,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3822180258261191
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8154783405985486,
+        "iou": 0.7004673205344454,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.029081791639328003
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.911668078685498,
+        "iou": 0.8497523435069493,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.363566517829895
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 132.31944660301087,
+    "epoch_seconds": 172.21230619604466
+  },
+  {
+    "epoch": 12,
+    "train_loss": 0.5691706859506667,
+    "validation_macro_dice": 0.8860558557852961,
+    "validation_macro_iou": 0.8134255074749251,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8757235970294294,
+        "iou": 0.8116070262641761,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38311623238228465
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8752973044020751,
+        "iou": 0.7870210584409344,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.024120606043759513
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9071466659243839,
+        "iou": 0.8416484377196645,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.37851154804229736
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 131.06604626699118,
+    "epoch_seconds": 170.69288569298806
+  },
+  {
+    "epoch": 13,
+    "train_loss": 0.5528588872402906,
+    "validation_macro_dice": 0.8814173049211677,
+    "validation_macro_iou": 0.809351848571178,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8732309911521702,
+        "iou": 0.8085004849206328,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3867581341717694
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8535074386786226,
+        "iou": 0.7598805147093608,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.028254829785403085
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9175134849327098,
+        "iou": 0.8596745460835404,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.36559659242630005
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 135.31167451897636,
+    "epoch_seconds": 174.79550234699855
+  },
+  {
+    "epoch": 14,
+    "train_loss": 0.5459409763570875,
+    "validation_macro_dice": 0.86728188777221,
+    "validation_macro_iou": 0.7878528254591991,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8698138906831379,
+        "iou": 0.8047976561712019,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37546539306640625
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8144815049679093,
+        "iou": 0.6989371599557702,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.026349035256049213
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9175502676655831,
+        "iou": 0.8598236602506248,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3570393919944763
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 132.8024294039933,
+    "epoch_seconds": 172.73813618399436
+  },
+  {
+    "epoch": 15,
+    "train_loss": 0.5256108522880822,
+    "validation_macro_dice": 0.8717682582175773,
+    "validation_macro_iou": 0.7966862049321858,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.869196120766371,
+        "iou": 0.8062537125512184,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3745267713392103
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8271613413844319,
+        "iou": 0.7217038868661875,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.028880120200269362
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.918947312501929,
+        "iou": 0.8621010153791515,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.360162615776062
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 134.29240079800365,
+    "epoch_seconds": 173.90490352996858
+  },
+  {
+    "epoch": 16,
+    "train_loss": 0.5167492877226323,
+    "validation_macro_dice": 0.8630693118353916,
+    "validation_macro_iou": 0.7844598760429925,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8786729605587424,
+        "iou": 0.8134276288264273,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3877408826673353
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7888804560235307,
+        "iou": 0.6730858733893029,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.034658723017748666
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9216545189239018,
+        "iou": 0.8668661259132475,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35448068380355835
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 131.27545819303486,
+    "epoch_seconds": 170.76661902701017
+  },
+  {
+    "epoch": 17,
+    "train_loss": 0.5133206909522414,
+    "validation_macro_dice": 0.8932160198536501,
+    "validation_macro_iou": 0.825076362982355,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8795620714713402,
+        "iou": 0.8165775682464446,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37569922369879644
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8754948150746623,
+        "iou": 0.7865446057870666,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02379751205444336
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9245911730149478,
+        "iou": 0.8721069149135539,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35540860891342163
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 138.87473657901864,
+    "epoch_seconds": 180.36163954099175
+  },
+  {
+    "epoch": 18,
+    "train_loss": 0.5025738216936588,
+    "validation_macro_dice": 0.8791827285028463,
+    "validation_macro_iou": 0.8076140156135283,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8774715870330114,
+        "iou": 0.81398848455872,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3874662244642103
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.835359109292346,
+        "iou": 0.7365223188524173,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.029935180264360765
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9247174891831813,
+        "iou": 0.8723312434294479,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35662513971328735
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 133.543612028996,
+    "epoch_seconds": 172.3204202229972
+  },
+  {
+    "epoch": 19,
+    "train_loss": 0.488484148401767,
+    "validation_macro_dice": 0.8816179943545777,
+    "validation_macro_iou": 0.8068696415752994,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8837101835854632,
+        "iou": 0.8208593660938576,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3850837913719383
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8383536426275691,
+        "iou": 0.7308471396929408,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02610164793098674
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9227901568507009,
+        "iou": 0.8689024189390999,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3660786747932434
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 132.4576871919562,
+    "epoch_seconds": 171.4195310069481
+  },
+  {
+    "epoch": 20,
+    "train_loss": 0.4914374458603561,
+    "validation_macro_dice": 0.8258438664096389,
+    "validation_macro_iou": 0.7400170813346493,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8798784926544923,
+        "iou": 0.8159052279341179,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3687284314954603
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.6592281619663146,
+        "iou": 0.5195523835680984,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.04139996539143955
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9384249446081098,
+        "iou": 0.8845936325017316,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.34667253494262695
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 132.56319604598684,
+    "epoch_seconds": 177.96782146499027
+  },
+  {
+    "epoch": 21,
+    "train_loss": 0.48878147127106786,
+    "validation_macro_dice": 0.852237420397211,
+    "validation_macro_iou": 0.7713214740999922,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8787775920992905,
+        "iou": 0.8160921795861208,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38020572146853887
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7569302589280192,
+        "iou": 0.6321312477025914,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03592378777616164
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9210044101643233,
+        "iou": 0.8657409950112642,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.36318618059158325
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 144.15716884599533,
+    "epoch_seconds": 184.82601252000313
+  },
+  {
+    "epoch": 22,
+    "train_loss": 0.4625185588374734,
+    "validation_macro_dice": 0.8987005020726276,
+    "validation_macro_iou": 0.8310299795962549,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8812122735934764,
+        "iou": 0.8190055109768292,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3715572872677365
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8728175389201561,
+        "iou": 0.7829028522753585,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02421344378415276
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9420716937042503,
+        "iou": 0.891181575536577,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3483150005340576
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 135.94150160899153,
+    "epoch_seconds": 177.77423324098345
+  },
+  {
+    "epoch": 23,
+    "train_loss": 0.4715658719651401,
+    "validation_macro_dice": 0.8970322462288317,
+    "validation_macro_iou": 0.82906440026321,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8826256928331454,
+        "iou": 0.8206162502788089,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38085751920133026
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8669069124672759,
+        "iou": 0.7761740374910645,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.025003669893040377
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.941564133386074,
+        "iou": 0.8904029130197568,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.34858179092407227
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 136.87427738698898,
+    "epoch_seconds": 177.052614745975
+  },
+  {
+    "epoch": 24,
+    "train_loss": 0.45513044157996774,
+    "validation_macro_dice": 0.8807659409541658,
+    "validation_macro_iou": 0.8104169114365439,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8828694849751213,
+        "iou": 0.8212975281487414,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.387074444745038
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8203627896579666,
+        "iou": 0.723955795429834,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03738908294369193
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9390655482294092,
+        "iou": 0.8859974107310564,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.34297531843185425
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 136.10538528300822,
+    "epoch_seconds": 174.87231356702978
+  },
+  {
+    "epoch": 25,
+    "train_loss": 0.44314739061519504,
+    "validation_macro_dice": 0.8885535119363922,
+    "validation_macro_iou": 0.8176425770332759,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8827464095654708,
+        "iou": 0.820778319592572,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38210770890519424
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8568275592860666,
+        "iou": 0.7573983819255458,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.024312447099124685
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.926086566957639,
+        "iou": 0.87475102958171,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3491978645324707
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 139.3880588549655,
+    "epoch_seconds": 180.4505655579851
+  },
+  {
+    "epoch": 26,
+    "train_loss": 0.4433258536737412,
+    "validation_macro_dice": 0.8721018212285897,
+    "validation_macro_iou": 0.7936587413683384,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8816552006519581,
+        "iou": 0.8190903192150912,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3864137804186022
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8156870199489396,
+        "iou": 0.6996411605875842,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.027029689620522893
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9189632430848713,
+        "iou": 0.8622447443023395,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3679044246673584
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 157.55002876301296,
+    "epoch_seconds": 204.7276701090159
+  },
+  {
+    "epoch": 27,
+    "train_loss": 0.44577840715646744,
+    "validation_macro_dice": 0.8771724927874199,
+    "validation_macro_iou": 0.80246833316958,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8812809881747894,
+        "iou": 0.8197735111222806,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3817645923511402
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8256694886126198,
+        "iou": 0.7155372040768199,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.028383027104770437
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9245670015748506,
+        "iou": 0.8720942843096396,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3607513904571533
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 161.6009533930337,
+    "epoch_seconds": 207.0776240110281
+  },
+  {
+    "epoch": 28,
+    "train_loss": 0.4323028805665672,
+    "validation_macro_dice": 0.8866279581526566,
+    "validation_macro_iou": 0.815565980923521,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8812465140418102,
+        "iou": 0.8191814044531572,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37477276776288004
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8360949086624347,
+        "iou": 0.735668385087884,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.027592122554779053
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9425424517537249,
+        "iou": 0.8918481532295215,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3452116847038269
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 159.76026485097827,
+    "epoch_seconds": 203.8571937829838
+  },
+  {
+    "epoch": 29,
+    "train_loss": 0.4356250953860581,
+    "validation_macro_dice": 0.8862648095726025,
+    "validation_macro_iou": 0.8154489498806363,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8855509159071222,
+        "iou": 0.8249175124217506,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3774160436681799
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8446150150938659,
+        "iou": 0.742253366733064,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.026631002040470347
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.928628497716819,
+        "iou": 0.8791759704870941,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3534542918205261
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 158.54611121001653,
+    "epoch_seconds": 202.23226855904795
+  },
+  {
+    "epoch": 30,
+    "train_loss": 0.4292042376473546,
+    "validation_macro_dice": 0.8954179245527415,
+    "validation_macro_iou": 0.8289056766481643,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8888184751457633,
+        "iou": 0.8290484404595332,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3761252325934333
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8706866808261822,
+        "iou": 0.7816444764312426,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.025924225940423852
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9267486176862787,
+        "iou": 0.876024113053717,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3524388074874878
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 137.32295753899962,
+    "epoch_seconds": 178.28032264398644
+  },
+  {
+    "epoch": 31,
+    "train_loss": 0.42351633473299444,
+    "validation_macro_dice": 0.8766768106341797,
+    "validation_macro_iou": 0.8006790479538767,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8860028224653694,
+        "iou": 0.8255921818544917,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3809600005278716
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8282699594060571,
+        "iou": 0.7200316119534879,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.030044834403430715
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9157576500311129,
+        "iou": 0.8564133500536504,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.37506335973739624
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 141.2574359230348,
+    "epoch_seconds": 182.5789102530107
+  },
+  {
+    "epoch": 32,
+    "train_loss": 0.4330640414264053,
+    "validation_macro_dice": 0.8657625733130088,
+    "validation_macro_iou": 0.7924486283395975,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8859643782222648,
+        "iou": 0.8252579339369998,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3785765364363387
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7676977915180803,
+        "iou": 0.6584164185845756,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.04594169031171238
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9436255501986814,
+        "iou": 0.8936715324972174,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35673022270202637
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 140.3982171859825,
+    "epoch_seconds": 181.0994579079561
+  },
+  {
+    "epoch": 33,
+    "train_loss": 0.4159568063914776,
+    "validation_macro_dice": 0.8863032571511978,
+    "validation_macro_iou": 0.8158727815933727,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8816311079383339,
+        "iou": 0.821039975465895,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3805440954259924
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.850849177783124,
+        "iou": 0.7511727705626364,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02467638867742875
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9264294857321355,
+        "iou": 0.8754055987515867,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3496477007865906
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 134.15449754503788,
+    "epoch_seconds": 175.33390348602552
+  },
+  {
+    "epoch": 34,
+    "train_loss": 0.41876789345405996,
+    "validation_macro_dice": 0.8681582444069657,
+    "validation_macro_iou": 0.7910513984784172,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8867852356193974,
+        "iou": 0.8258116018918946,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38503945840371623
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7785769705582775,
+        "iou": 0.6615005919416062,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.034426428815897775
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9391125270432219,
+        "iou": 0.8858420016017505,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.34695565700531006
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 144.68650987697765,
+    "epoch_seconds": 186.41571637796005
+  },
+  {
+    "epoch": 35,
+    "train_loss": 0.41002252511680126,
+    "validation_macro_dice": 0.8978514502643563,
+    "validation_macro_iou": 0.8292231978154598,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8888114370341569,
+        "iou": 0.8286771815418152,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37828187684755066
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8639126174335428,
+        "iou": 0.7702562336746829,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.025980718872126413
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9408302963253694,
+        "iou": 0.8887361782298815,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3585500121116638
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 144.13518696202664,
+    "epoch_seconds": 189.82036483299453
+  },
+  {
+    "epoch": 36,
+    "train_loss": 0.41768739465624094,
+    "validation_macro_dice": 0.8955804794841761,
+    "validation_macro_iou": 0.829894480458162,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8873054559406987,
+        "iou": 0.8276854801957892,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3744141862199113
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8706047703499208,
+        "iou": 0.7822807636035584,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02390437266405891
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9288312121619087,
+        "iou": 0.8797171975751386,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35377568006515503
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 144.5901124899974,
+    "epoch_seconds": 188.6686935769976
+  },
+  {
+    "epoch": 37,
+    "train_loss": 0.4060917866881937,
+    "validation_macro_dice": 0.8871956177710881,
+    "validation_macro_iou": 0.817429278420532,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8833292387045173,
+        "iou": 0.8229694542763883,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.36765516126478043
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8511366698282654,
+        "iou": 0.7527608415669543,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02695146027733298
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9271209447804818,
+        "iou": 0.8765575394182534,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.349875807762146
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 136.72035469900584,
+    "epoch_seconds": 177.59348605101695
+  },
+  {
+    "epoch": 38,
+    "train_loss": 0.4157064943574369,
+    "validation_macro_dice": 0.8815736978162437,
+    "validation_macro_iou": 0.8084992406471286,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8823103826267916,
+        "iou": 0.8216252079291179,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.39258142419763514
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8378375555782142,
+        "iou": 0.731810000790098,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.028415572993895587
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9245731552437253,
+        "iou": 0.8720625132221699,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3625471591949463
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 133.89004891802324,
+    "epoch_seconds": 174.57156624103663
+  },
+  {
+    "epoch": 39,
+    "train_loss": 0.4059244936797768,
+    "validation_macro_dice": 0.8829850998816587,
+    "validation_macro_iou": 0.8096588895284825,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8875723811631544,
+        "iou": 0.8282700038826268,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3788303684543919
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8340464674447676,
+        "iou": 0.7237720700350977,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02602051549098071
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9273364510370545,
+        "iou": 0.8769345946677229,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3519710898399353
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 142.81769095698837,
+    "epoch_seconds": 184.79164954199223
+  },
+  {
+    "epoch": 40,
+    "train_loss": 0.405597458826378,
+    "validation_macro_dice": 0.8912543740826998,
+    "validation_macro_iou": 0.8225550658651822,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8782445654312965,
+        "iou": 0.8171570406205447,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38398495235958613
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.857491784097891,
+        "iou": 0.7666870833541485,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.028005475507063025
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9380267727189118,
+        "iou": 0.8838210736208537,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3719925284385681
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 141.34658129903255,
+    "epoch_seconds": 183.64996985904872
+  },
+  {
+    "epoch": 41,
+    "train_loss": 0.4033604171127081,
+    "validation_macro_dice": 0.8656888896098871,
+    "validation_macro_iou": 0.7906373760201212,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8872363829254973,
+        "iou": 0.8280320886607596,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3829454989046664
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7670511431744211,
+        "iou": 0.6515869281410175,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03524617938434377
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9427791427297428,
+        "iou": 0.8922931112585867,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3528062701225281
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 142.54087339696707,
+    "epoch_seconds": 183.81912052299595
+  },
+  {
+    "epoch": 42,
+    "train_loss": 0.40390573255717754,
+    "validation_macro_dice": 0.8584206011902076,
+    "validation_macro_iou": 0.7833059478556802,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8865839663529695,
+        "iou": 0.8273391720604362,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37185400885504644
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7584781278655248,
+        "iou": 0.6405339515283917,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.0348982968751122
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9301997093521286,
+        "iou": 0.8820447199782127,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.34662407636642456
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 143.24358888098504,
+    "epoch_seconds": 184.46007057797397
+  },
+  {
+    "epoch": 43,
+    "train_loss": 0.4070900618098676,
+    "validation_macro_dice": 0.8867665152723155,
+    "validation_macro_iou": 0.8177979572038451,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8866186314157097,
+        "iou": 0.8271021742963932,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38765737172719594
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8484784903179721,
+        "iou": 0.7530495156412621,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.026145324987523696
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9252024240832646,
+        "iou": 0.87324218167388,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.36465227603912354
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 137.0525813580025,
+    "epoch_seconds": 179.06922370899701
+  },
+  {
+    "epoch": 44,
+    "train_loss": 0.40483487001620233,
+    "validation_macro_dice": 0.8974611127619978,
+    "validation_macro_iou": 0.8308633007726799,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8848809740787811,
+        "iou": 0.8249530641843658,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37361949198954814
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8630329698939394,
+        "iou": 0.7720567019082465,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.025434288031914654
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9444693943132731,
+        "iou": 0.8955801362254271,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.34878218173980713
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 158.12099351698998,
+    "epoch_seconds": 203.85021320800297
+  },
+  {
+    "epoch": 45,
+    "train_loss": 0.3910322096198797,
+    "validation_macro_dice": 0.9019836604929479,
+    "validation_macro_iou": 0.8376375292364062,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8818367047720489,
+        "iou": 0.8216185517212973,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3775876019452069
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.881550183867958,
+        "iou": 0.7988400347874821,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.023507780888501334
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9425640928388364,
+        "iou": 0.8924540012004392,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3508910536766052
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 145.71549974399386,
+    "epoch_seconds": 187.64661002799403
+  },
+  {
+    "epoch": 46,
+    "train_loss": 0.40054170112125576,
+    "validation_macro_dice": 0.8863626761807163,
+    "validation_macro_iou": 0.8186202147927469,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.883211869779286,
+        "iou": 0.822485300999137,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3845266393713049
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.832651763844303,
+        "iou": 0.7402663264356186,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03232360061477212
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9432243949185597,
+        "iou": 0.8931090169434854,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3571191430091858
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 152.06633959099418,
+    "epoch_seconds": 197.0476748709916
+  },
+  {
+    "epoch": 47,
+    "train_loss": 0.4037670507095754,
+    "validation_macro_dice": 0.8685816444813884,
+    "validation_macro_iou": 0.7915048296122261,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8876374372312416,
+        "iou": 0.8271071070346452,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38585621601826436
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.790209236952179,
+        "iou": 0.6694166462661104,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.034084690844311434
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9278982592607445,
+        "iou": 0.8779907355359224,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3582141399383545
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 149.97995186399203,
+    "epoch_seconds": 193.95165040099528
+  },
+  {
+    "epoch": 48,
+    "train_loss": 0.3889176235534251,
+    "validation_macro_dice": 0.8713912470267188,
+    "validation_macro_iou": 0.8009893221851411,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.884882234434772,
+        "iou": 0.8253710020238733,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3850054354281039
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7850867912313183,
+        "iou": 0.6826870708527407,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03862321376800537
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.944204715414066,
+        "iou": 0.8949098936788091,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3426620364189148
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 144.07475696201436,
+    "epoch_seconds": 185.95666451600846
+  },
+  {
+    "epoch": 49,
+    "train_loss": 0.3902931234333664,
+    "validation_macro_dice": 0.8797004231384516,
+    "validation_macro_iou": 0.8063724288701838,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8879994925388853,
+        "iou": 0.8298961952353184,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37657083047402873
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8207743798949527,
+        "iou": 0.7068398403029328,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.025667769943966585
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9303273969815169,
+        "iou": 0.8823812510722997,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3483978509902954
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 148.3106325190165,
+    "epoch_seconds": 191.22174972802168
+  },
+  {
+    "epoch": 50,
+    "train_loss": 0.3855180465616286,
+    "validation_macro_dice": 0.9037545719263447,
+    "validation_macro_iou": 0.8385359115942812,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8855186605933859,
+        "iou": 0.8257248385314249,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.36986521128061656
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8838101766888764,
+        "iou": 0.7988845795537451,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.023475597009939307
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9419348784967717,
+        "iou": 0.8909983166976734,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3474840521812439
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 145.06611814000644,
+    "epoch_seconds": 188.51020779198734
+  },
+  {
+    "epoch": 51,
+    "train_loss": 0.39159901184029877,
+    "validation_macro_dice": 0.8806115868102591,
+    "validation_macro_iou": 0.8046879012511449,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8899380112875074,
+        "iou": 0.8311883649746553,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38279414821315455
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8091044486940301,
+        "iou": 0.6907234240182591,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.028967921348179087
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9427923004492398,
+        "iou": 0.8921519147605204,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3639014959335327
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 145.47078797902213,
+    "epoch_seconds": 186.96691078302683
+  },
+  {
+    "epoch": 52,
+    "train_loss": 0.39251351123675704,
+    "validation_macro_dice": 0.8890840496502692,
+    "validation_macro_iou": 0.8207779332496324,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8861927254874931,
+        "iou": 0.8271521753092684,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3697639671531883
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8518611356762706,
+        "iou": 0.7549676213947132,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.0279301957172506
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9291982877870442,
+        "iou": 0.8802140030449158,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.352075457572937
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 142.16989460896002,
+    "epoch_seconds": 184.10530965396902
+  },
+  {
+    "epoch": 53,
+    "train_loss": 0.38229286950081587,
+    "validation_macro_dice": 0.8538009976182037,
+    "validation_macro_iou": 0.7715006984275975,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8859824142526971,
+        "iou": 0.82730358217953,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38431940851984797
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7459210043714793,
+        "iou": 0.6064024676875502,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03148179720429813
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9294995742304344,
+        "iou": 0.8807960454157123,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3594985604286194
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 144.6454571200302,
+    "epoch_seconds": 188.10315709398128
+  },
+  {
+    "epoch": 54,
+    "train_loss": 0.38163133221678436,
+    "validation_macro_dice": 0.8897880722597732,
+    "validation_macro_iou": 0.8202610597738685,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8888153942460904,
+        "iou": 0.8301454693701013,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38559269260715795
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.853457588799025,
+        "iou": 0.754187599531932,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.025718145510729623
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9270912337342041,
+        "iou": 0.8764501104195721,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3599734902381897
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 148.99354704201687,
+    "epoch_seconds": 193.11079131800216
+  },
+  {
+    "epoch": 55,
+    "train_loss": 0.38349131937138736,
+    "validation_macro_dice": 0.9008802062494677,
+    "validation_macro_iou": 0.8341170325947678,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8840847903661745,
+        "iou": 0.8244561013907643,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3767788861248944
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8741724609117295,
+        "iou": 0.7827793983278435,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.024676414973595562
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9443833674704991,
+        "iou": 0.8951155980656953,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35228729248046875
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 145.882364864985,
+    "epoch_seconds": 189.1362324160291
+  },
+  {
+    "epoch": 56,
+    "train_loss": 0.3760123774409294,
+    "validation_macro_dice": 0.8901659085509973,
+    "validation_macro_iou": 0.8199120993207325,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8883107657057625,
+        "iou": 0.8299531348850109,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38316654514622045
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.837372719000336,
+        "iou": 0.7338990123493886,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02866620964863721
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9448142409468936,
+        "iou": 0.8958841507277979,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35753268003463745
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 145.00438049901277,
+    "epoch_seconds": 186.07059505896177
+  },
+  {
+    "epoch": 57,
+    "train_loss": 0.3767446770798415,
+    "validation_macro_dice": 0.8995027910491156,
+    "validation_macro_iou": 0.8340694131722265,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8861803973966681,
+        "iou": 0.8275339412965402,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3872482712204392
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8660886893743232,
+        "iou": 0.7763497389449066,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02545999691766851
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9462392863763553,
+        "iou": 0.8983245592752325,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35581493377685547
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 135.77437753800768,
+    "epoch_seconds": 175.11692778998986
+  },
+  {
+    "epoch": 58,
+    "train_loss": 0.3866159033495933,
+    "validation_macro_dice": 0.891854904284914,
+    "validation_macro_iou": 0.8249916920854147,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8864918828185766,
+        "iou": 0.8270400612168886,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3888642594620988
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8585135839272829,
+        "iou": 0.7651327432678068,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.026441560072057387
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9305592461088825,
+        "iou": 0.8828022717715486,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.34694916009902954
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 136.11755808599992,
+    "epoch_seconds": 176.36557008797536
+  },
+  {
+    "epoch": 59,
+    "train_loss": 0.38848524005152285,
+    "validation_macro_dice": 0.8915896722626554,
+    "validation_macro_iou": 0.8210722182280527,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8875126999757417,
+        "iou": 0.8293926817454571,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3805451264252534
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8429264127696846,
+        "iou": 0.7387616705260289,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.026115194839589736
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9443299040425395,
+        "iou": 0.8950623024126719,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.348787784576416
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 137.99716153996997,
+    "epoch_seconds": 177.5994233029778
+  },
+  {
+    "epoch": 60,
+    "train_loss": 0.37154246983118355,
+    "validation_macro_dice": 0.8842743391492216,
+    "validation_macro_iou": 0.8125646320282863,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8888041210038556,
+        "iou": 0.8298298845675515,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3744607873865076
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8340106143406532,
+        "iou": 0.7261450237180188,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.027264739660655752
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9300082821031559,
+        "iou": 0.881718987799289,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3495936989784241
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 131.8384611440124,
+    "epoch_seconds": 173.1504396800301
+  },
+  {
+    "epoch": 61,
+    "train_loss": 0.3759376963134855,
+    "validation_macro_dice": 0.895799808791968,
+    "validation_macro_iou": 0.8288968738069834,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8869461623774639,
+        "iou": 0.8275249837166455,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38383669466585724
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8718679429121725,
+        "iou": 0.7799523661762187,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.023348270970232347
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9285853210862677,
+        "iou": 0.8792132715280859,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35073554515838623
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 145.76871090498753,
+    "epoch_seconds": 189.41901134798536
+  },
+  {
+    "epoch": 62,
+    "train_loss": 0.38782177632674575,
+    "validation_macro_dice": 0.8117615336188022,
+    "validation_macro_iou": 0.7297757881207998,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8888727025403513,
+        "iou": 0.8300692560017376,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38334923821526606
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.6191636721961443,
+        "iou": 0.4823623274465967,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.05645320783643162
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9272482261199111,
+        "iou": 0.876895780914065,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35660338401794434
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 147.89425929897698,
+    "epoch_seconds": 190.1279568359605
+  },
+  {
+    "epoch": 63,
+    "train_loss": 0.38474017125554383,
+    "validation_macro_dice": 0.8926863854435321,
+    "validation_macro_iou": 0.8243252192022453,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8872101300928452,
+        "iou": 0.8276202295722508,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38080081424197637
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8630166687411586,
+        "iou": 0.7675382775409476,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02689254459212808
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9278323574965923,
+        "iou": 0.8778171504935375,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3569278120994568
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 142.10673299699556,
+    "epoch_seconds": 184.45105764799519
+  },
+  {
+    "epoch": 64,
+    "train_loss": 0.3810796500183642,
+    "validation_macro_dice": 0.8711488916947974,
+    "validation_macro_iou": 0.801772281122131,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8903154499252274,
+        "iou": 0.8320160289808666,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3809602067277238
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7776615649414174,
+        "iou": 0.676216646263489,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.042767984025618606
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9454696602177471,
+        "iou": 0.8970841681220373,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3538512587547302
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 136.46123158204136,
+    "epoch_seconds": 176.70859171199845
+  },
+  {
+    "epoch": 65,
+    "train_loss": 0.3883941874373704,
+    "validation_macro_dice": 0.8705359442362676,
+    "validation_macro_iou": 0.7928069979852177,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.885578676230524,
+        "iou": 0.8257693465591183,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37641556198532516
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8022979349730616,
+        "iou": 0.6818658485880745,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.030473718748373145
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9237312215052169,
+        "iou": 0.8707857988084606,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35676145553588867
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 135.63062542502303,
+    "epoch_seconds": 175.20635555300396
+  },
+  {
+    "epoch": 66,
+    "train_loss": 0.3868943275883794,
+    "validation_macro_dice": 0.8586375011020045,
+    "validation_macro_iou": 0.7770657083459085,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8837576755289331,
+        "iou": 0.8243825094007586,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37629988386824326
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7702043111671056,
+        "iou": 0.6392440764292335,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.0292369346408283
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9219505166099748,
+        "iou": 0.8675705392077334,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.36082321405410767
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 141.69783840700984,
+    "epoch_seconds": 184.54448074300308
+  },
+  {
+    "epoch": 67,
+    "train_loss": 0.3703966464381665,
+    "validation_macro_dice": 0.9002417022852277,
+    "validation_macro_iou": 0.8345213836863175,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8844395053851204,
+        "iou": 0.8252363441903956,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37608172442461996
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.871734910280022,
+        "iou": 0.7828696455935998,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02653734210659476
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9445506911905409,
+        "iou": 0.895458161274957,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3485650420188904
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 138.9564103409648,
+    "epoch_seconds": 181.3494936999632
+  },
+  {
+    "epoch": 68,
+    "train_loss": 0.3809155917260796,
+    "validation_macro_dice": 0.9007035517076217,
+    "validation_macro_iou": 0.8374498353339099,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8874166095490363,
+        "iou": 0.8281637479530424,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3721558854386613
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8846429493395026,
+        "iou": 0.8023687899929216,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.024714277947650236
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9300510962343261,
+        "iou": 0.8818169680557657,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35089200735092163
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 144.9711072970531,
+    "epoch_seconds": 188.105052826053
+  },
+  {
+    "epoch": 69,
+    "train_loss": 0.3744035584386438,
+    "validation_macro_dice": 0.9041658431849537,
+    "validation_macro_iou": 0.8409350302158153,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8832288651166459,
+        "iou": 0.8226502786322718,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3823765935124578
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.883316155595557,
+        "iou": 0.8023052799632161,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.026238872724420884
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9459525088426586,
+        "iou": 0.8978495320519582,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3585561513900757
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 144.7740690180217,
+    "epoch_seconds": 187.1428882110049
+  },
+  {
+    "epoch": 70,
+    "train_loss": 0.3728059991262853,
+    "validation_macro_dice": 0.9032405269910786,
+    "validation_macro_iou": 0.8387034225671943,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8885866399856408,
+        "iou": 0.8305686537272886,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38363276301203547
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8766765879964676,
+        "iou": 0.7902480915803425,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.025911114671651053
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9444583529911275,
+        "iou": 0.8952935223939519,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35793542861938477
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 143.83441352297086,
+    "epoch_seconds": 184.99681812198833
+  },
+  {
+    "epoch": 71,
+    "train_loss": 0.38112749392166734,
+    "validation_macro_dice": 0.889892815689962,
+    "validation_macro_iou": 0.8206005113100518,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8862951798399304,
+        "iou": 0.8271887213920561,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38802811906144424
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8403555489376562,
+        "iou": 0.7420149838268193,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.030985292266396916
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9430277182922995,
+        "iou": 0.8925978287112802,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3580051064491272
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 153.1264501339756,
+    "epoch_seconds": 199.07324883399997
+  },
+  {
+    "epoch": 72,
+    "train_loss": 0.38132514734752476,
+    "validation_macro_dice": 0.903855897542729,
+    "validation_macro_iou": 0.839242390056337,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8916983622094182,
+        "iou": 0.8345343389929791,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38221019023173564
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8738685056771242,
+        "iou": 0.7850958696026185,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02629790674237644
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9460008247416446,
+        "iou": 0.8980969615734137,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.34968167543411255
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 148.49730675300816,
+    "epoch_seconds": 190.92821119300788
+  },
+  {
+    "epoch": 73,
+    "train_loss": 0.37135341111570597,
+    "validation_macro_dice": 0.8942234674639712,
+    "validation_macro_iou": 0.8287940198380458,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8866763531645134,
+        "iou": 0.8273905226065456,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3779884544578758
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8666259014032971,
+        "iou": 0.7784436685657818,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.027403894592733943
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9293681478241027,
+        "iou": 0.8805478683418101,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35198974609375
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 143.68355912098195,
+    "epoch_seconds": 190.1505479909829
+  },
+  {
+    "epoch": 74,
+    "train_loss": 0.3780228798277676,
+    "validation_macro_dice": 0.86478140001712,
+    "validation_macro_iou": 0.7877582455980865,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8854456753545809,
+        "iou": 0.8269989022886375,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3775890453441723
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7804174638102772,
+        "iou": 0.6571000011482342,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.033630659475046044
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.928481060886502,
+        "iou": 0.8791758333573877,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35357946157455444
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 146.93922287301393,
+    "epoch_seconds": 189.76439148600912
+  },
+  {
+    "epoch": 75,
+    "train_loss": 0.37382411072030663,
+    "validation_macro_dice": 0.8930250906099259,
+    "validation_macro_iou": 0.8245779053482197,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.888761650341688,
+        "iou": 0.8315289920174193,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37562684755067566
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8448287945734572,
+        "iou": 0.744949911696779,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.027718438821680406
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9454848269146321,
+        "iou": 0.8972548123304608,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.350192129611969
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 141.15654258296126,
+    "epoch_seconds": 184.27636751596583
+  },
+  {
+    "epoch": 76,
+    "train_loss": 0.36716916738078,
+    "validation_macro_dice": 0.7826079621266402,
+    "validation_macro_iou": 0.7066950068586987,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8890317432424228,
+        "iou": 0.8311303864383887,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3771615930505701
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.5136960317516022,
+        "iou": 0.39264686659949627,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.11142666813205271
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9450961113858953,
+        "iou": 0.8963077675382107,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3453623652458191
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 136.65102125698468,
+    "epoch_seconds": 175.93051385699073
+  },
+  {
+    "epoch": 77,
+    "train_loss": 0.37178330472670496,
+    "validation_macro_dice": 0.8648791744007305,
+    "validation_macro_iou": 0.7944612732872267,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8885065401116884,
+        "iou": 0.8306351405372966,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37997745823215795
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7762736062137879,
+        "iou": 0.6713051870675945,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.04446311996263616
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9298573768767153,
+        "iou": 0.8814434922567893,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35417693853378296
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 133.0299428020371,
+    "epoch_seconds": 172.89555866201408
+  },
+  {
+    "epoch": 78,
+    "train_loss": 0.3661864325404167,
+    "validation_macro_dice": 0.8930165559262514,
+    "validation_macro_iou": 0.822534647973851,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8881796778991213,
+        "iou": 0.8293672609332144,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3760567742425042
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8457682832636837,
+        "iou": 0.7418283288385668,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02563934729379766
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9451017066159493,
+        "iou": 0.8964083541497716,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3483229875564575
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 131.31335944199236,
+    "epoch_seconds": 171.1400189039996
+  },
+  {
+    "epoch": 79,
+    "train_loss": 0.3702221617568284,
+    "validation_macro_dice": 0.8414759202488238,
+    "validation_macro_iou": 0.7580355951316867,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8904609146815895,
+        "iou": 0.833074651610627,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38488913871146535
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7061437214780714,
+        "iou": 0.5630366843928496,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.034600457724402935
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9278231245868105,
+        "iou": 0.8779954493915838,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3509104251861572
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 130.97133515099995,
+    "epoch_seconds": 170.15487259300426
+  },
+  {
+    "epoch": 80,
+    "train_loss": 0.37036374281160533,
+    "validation_macro_dice": 0.8408757903429586,
+    "validation_macro_iou": 0.7625920831746789,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8891584189674252,
+        "iou": 0.831179558313513,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37627431508657094
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.686507516724665,
+        "iou": 0.5569379335216467,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.04769879053620731
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9469614353367853,
+        "iou": 0.899658757688877,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3577542304992676
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 131.37490339798387,
+    "epoch_seconds": 170.00170564296423
+  },
+  {
+    "epoch": 81,
+    "train_loss": 0.3719529833178967,
+    "validation_macro_dice": 0.8623233638945734,
+    "validation_macro_iou": 0.7930936779691494,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8856415586832164,
+        "iou": 0.8264161237597368,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3828329137853674
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7539038062605824,
+        "iou": 0.6523667637083348,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.05372905117623946
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9474247267399213,
+        "iou": 0.9004981464393762,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3501420021057129
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 132.3697863779962,
+    "epoch_seconds": 171.28140167996753
+  },
+  {
+    "epoch": 82,
+    "train_loss": 0.3676479705609381,
+    "validation_macro_dice": 0.8736783518870187,
+    "validation_macro_iou": 0.8021763446640273,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8869952145156151,
+        "iou": 0.8285597756526588,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38296405689136404
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8033424295901391,
+        "iou": 0.6950578736303742,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03478810717077816
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9306974115553017,
+        "iou": 0.8829113847090488,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3511894941329956
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 131.38517526595388,
+    "epoch_seconds": 170.3306145700044
+  },
+  {
+    "epoch": 83,
+    "train_loss": 0.36938179889693856,
+    "validation_macro_dice": 0.8965175491569123,
+    "validation_macro_iou": 0.8306646130067739,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.88412589281554,
+        "iou": 0.8243038007866726,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38322180670660894
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8781087946862192,
+        "iou": 0.7908238986510447,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.024429046055849862
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9273179599689778,
+        "iou": 0.8768661395826043,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.36277204751968384
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 133.16916476999177,
+    "epoch_seconds": 172.4335697100032
+  },
+  {
+    "epoch": 84,
+    "train_loss": 0.38083225581794977,
+    "validation_macro_dice": 0.8321664091617965,
+    "validation_macro_iou": 0.7528097011223016,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8904530325862627,
+        "iou": 0.8325620335230554,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38199594858530406
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.6759939467003524,
+        "iou": 0.5440419290797788,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.05163963402018828
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9300522481987747,
+        "iou": 0.8818251407640705,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35882627964019775
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 130.73988927999744,
+    "epoch_seconds": 169.85733675700612
+  },
+  {
+    "epoch": 85,
+    "train_loss": 0.3703473375644535,
+    "validation_macro_dice": 0.9100533897446731,
+    "validation_macro_iou": 0.8495575863967701,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8884935488877832,
+        "iou": 0.8302294689343307,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3859094155801309
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8979794453717193,
+        "iou": 0.8241587641342207,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.024056857123094445
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9436871749745168,
+        "iou": 0.8942845261217588,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.34641867876052856
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 133.93794767098734,
+    "epoch_seconds": 172.98788393195719
+  },
+  {
+    "epoch": 86,
+    "train_loss": 0.370549084385857,
+    "validation_macro_dice": 0.8537738645066663,
+    "validation_macro_iou": 0.7760736886787848,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.889912563424919,
+        "iou": 0.8324498893260821,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37477668556007177
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7422644491640696,
+        "iou": 0.6155226018951421,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03838110758977778
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9291445809310106,
+        "iou": 0.8802485748151302,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3433576226234436
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 130.57921610801714,
+    "epoch_seconds": 169.23206811601995
+  },
+  {
+    "epoch": 87,
+    "train_loss": 0.36137664527632296,
+    "validation_macro_dice": 0.9050855469758406,
+    "validation_macro_iou": 0.8424361690527217,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8851425025830506,
+        "iou": 0.826244199445252,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3768916774440456
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8827128271096238,
+        "iou": 0.8005915486756917,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.025404816164689904
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9474013112348472,
+        "iou": 0.9004727590372212,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3526669144630432
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 131.35070605698274,
+    "epoch_seconds": 170.48117582598934
+  },
+  {
+    "epoch": 88,
+    "train_loss": 0.37727972166612744,
+    "validation_macro_dice": 0.8327591096231483,
+    "validation_macro_iou": 0.7537818059301912,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8880620391140512,
+        "iou": 0.830596685191477,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3831413887642525
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.6814089883977932,
+        "iou": 0.5512017344337113,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.0510230046861312
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9288063013576005,
+        "iou": 0.8795469981653854,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35857659578323364
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 130.56620859203395,
+    "epoch_seconds": 169.76371740200557
+  },
+  {
+    "epoch": 89,
+    "train_loss": 0.37213229178451,
+    "validation_macro_dice": 0.8703904391780829,
+    "validation_macro_iou": 0.8010990912328962,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8868352401481421,
+        "iou": 0.8284408342234492,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38054615742451436
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7921815870794088,
+        "iou": 0.6892516508272278,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03911311310880324
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.932154490306698,
+        "iou": 0.8856047886480116,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3528023362159729
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 131.92406939400826,
+    "epoch_seconds": 171.9750971540343
+  },
+  {
+    "epoch": 90,
+    "train_loss": 0.36453667446039617,
+    "validation_macro_dice": 0.896552970448892,
+    "validation_macro_iou": 0.8288162761599609,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.886329845041416,
+        "iou": 0.8288924622393895,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3720026789484797
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8551737965157958,
+        "iou": 0.7557632056715028,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.026067007113905513
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9481552697894644,
+        "iou": 0.9017931605689904,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35061484575271606
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 131.11232128500706,
+    "epoch_seconds": 170.56020061904564
+  },
+  {
+    "epoch": 91,
+    "train_loss": 0.36879248078912497,
+    "validation_macro_dice": 0.8931560116635305,
+    "validation_macro_iou": 0.8270385914343391,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8868913509244226,
+        "iou": 0.829185740027182,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37752759778821793
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8468302055814181,
+        "iou": 0.7543709487869483,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.030099054469781762
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9457464784847514,
+        "iou": 0.897559085488887,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35708653926849365
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 133.1619501489913,
+    "epoch_seconds": 172.012754779018
+  },
+  {
+    "epoch": 92,
+    "train_loss": 0.37254405999556184,
+    "validation_macro_dice": 0.8809432595620154,
+    "validation_macro_iou": 0.8093096616325249,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.890464098911036,
+        "iou": 0.8324805918810579,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.38116743757918076
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8073187212587906,
+        "iou": 0.6990639981537411,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03199421482927659
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9450469585162196,
+        "iou": 0.8963843948627759,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3527466058731079
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 133.14967746898765,
+    "epoch_seconds": 172.2022148569813
+  },
+  {
+    "epoch": 93,
+    "train_loss": 0.3669804942328483,
+    "validation_macro_dice": 0.8715570945854365,
+    "validation_macro_iou": 0.8071929209689044,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8886472859879427,
+        "iou": 0.8321986142893284,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3786561295792863
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.7958794203321323,
+        "iou": 0.7073009115786864,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.051573730566922354
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9301445774362342,
+        "iou": 0.8820792370386985,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.34756964445114136
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 132.72043674899032,
+    "epoch_seconds": 171.7333856349578
+  },
+  {
+    "epoch": 94,
+    "train_loss": 0.3597662497777492,
+    "validation_macro_dice": 0.8984583194276273,
+    "validation_macro_iou": 0.8335924982264338,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.889235600339804,
+        "iou": 0.8316043805880841,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37570953369140625
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8599664590107372,
+        "iou": 0.7708109190380961,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02802591201137094
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9461728989323408,
+        "iou": 0.8983621950531214,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.34295207262039185
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 129.70731335598975,
+    "epoch_seconds": 169.98738441203022
+  },
+  {
+    "epoch": 95,
+    "train_loss": 0.36797413299791515,
+    "validation_macro_dice": 0.8988548459891774,
+    "validation_macro_iou": 0.8344250666373189,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8865188982271982,
+        "iou": 0.8278933393806017,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3807158599028716
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8642000718323529,
+        "iou": 0.7776219342917914,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.028827141312991873
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.945845567907981,
+        "iou": 0.8977599262395636,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.354223370552063
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 130.12892683502287,
+    "epoch_seconds": 169.3296440790291
+  },
+  {
+    "epoch": 96,
+    "train_loss": 0.36936218780465424,
+    "validation_macro_dice": 0.884924770299986,
+    "validation_macro_iou": 0.8159355412248477,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8872458073676934,
+        "iou": 0.8297894389194566,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.385183385900549
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8210649915771082,
+        "iou": 0.7192565270783025,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.03281444574103636
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9464635119551563,
+        "iou": 0.8987606576767839,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3523205518722534
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 130.12363092502346,
+    "epoch_seconds": 169.6149879260338
+  },
+  {
+    "epoch": 97,
+    "train_loss": 0.3648996385745704,
+    "validation_macro_dice": 0.8973849930016948,
+    "validation_macro_iou": 0.8331662607603869,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8861836224403868,
+        "iou": 0.8286340142554305,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37754058837890625
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.876727389780968,
+        "iou": 0.7905137783502946,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.026073639883714562
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9292439667837298,
+        "iou": 0.8803509896754357,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35641366243362427
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 138.965154126985,
+    "epoch_seconds": 183.70298808795633
+  },
+  {
+    "epoch": 98,
+    "train_loss": 0.3622891113627702,
+    "validation_macro_dice": 0.8836211588330682,
+    "validation_macro_iou": 0.8130170232978041,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8895510840507265,
+        "iou": 0.8322367083501702,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.37602605046452703
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.816012901650629,
+        "iou": 0.710019940431091,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.030289012719603145
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9452994907978494,
+        "iou": 0.8967944211121511,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35107743740081787
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 131.61027782701422,
+    "epoch_seconds": 171.11170134402346
+  },
+  {
+    "epoch": 99,
+    "train_loss": 0.3694938411936164,
+    "validation_macro_dice": 0.8953314591009963,
+    "validation_macro_iou": 0.8298122585551985,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.8885767470631615,
+        "iou": 0.8308847193327148,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3790528580949113
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8688894219495306,
+        "iou": 0.7794376854466443,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.027737886590116164
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.928528208290297,
+        "iou": 0.8791143708862363,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.35403668880462646
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 134.24703352403594,
+    "epoch_seconds": 173.88450679800007
+  },
+  {
+    "epoch": 100,
+    "train_loss": 0.3653690926730633,
+    "validation_macro_dice": 0.8972680698610761,
+    "validation_macro_iou": 0.8337661810449962,
+    "validation_domains": {
+      "EMPS": {
+        "records": 74,
+        "patches": 74,
+        "dice": 0.88286429227975,
+        "iou": 0.8249078915486918,
+        "true_foreground": 0.36021278999947215,
+        "predicted_foreground": 0.3709459047059755
+      },
+      "HRTEM": {
+        "records": 68,
+        "patches": 17408,
+        "dice": 0.8631230728252101,
+        "iou": 0.7786063622633685,
+        "true_foreground": 0.02318001231726478,
+        "predicted_foreground": 0.02734070928657756
+      },
+      "Co3O4": {
+        "records": 64,
+        "patches": 256,
+        "dice": 0.9458168444782684,
+        "iou": 0.8977842893229282,
+        "true_foreground": 0.354617178440094,
+        "predicted_foreground": 0.3441839814186096
+      }
+    },
+    "changed_parameter_tensors": 18,
+    "encoder_unchanged": true,
+    "training_seconds": 137.69372109899996,
+    "epoch_seconds": 179.39639636100037
+  }
+]

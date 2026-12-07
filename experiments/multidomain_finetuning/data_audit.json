@@ -1,0 +1,97 @@
+{
+  "cross_dataset_duplicates": [],
+  "cross_split_duplicates": [],
+  "duplicate_groups": [],
+  "emps_pairs_verified": 465,
+  "fingerprint_scope": "Exact preprocessed source arrays, including shape and dtype",
+  "foreground_statistics": {
+    "Co3O4/test": {
+      "count": 64,
+      "empty_records": 0,
+      "maximum": 0.6216468811035156,
+      "mean": 0.3791015148162842,
+      "median": 0.4113750457763672,
+      "minimum": 0.036327362060546875
+    },
+    "Co3O4/train": {
+      "count": 128,
+      "empty_records": 0,
+      "maximum": 0.8710594177246094,
+      "mean": 0.4058399796485901,
+      "median": 0.4319305419921875,
+      "minimum": 0.00201416015625
+    },
+    "Co3O4/validation": {
+      "count": 64,
+      "empty_records": 1,
+      "maximum": 0.5331077575683594,
+      "mean": 0.354617178440094,
+      "median": 0.40395164489746094,
+      "minimum": 0.0
+    },
+    "EMPS/test": {
+      "count": 99,
+      "empty_records": 0,
+      "maximum": 0.9304962158203125,
+      "mean": 0.30874202227351644,
+      "median": 0.228729248046875,
+      "minimum": 0.011474609375
+    },
+    "EMPS/train": {
+      "count": 292,
+      "empty_records": 0,
+      "maximum": 0.939300537109375,
+      "mean": 0.33704632275725066,
+      "median": 0.2775421142578125,
+      "minimum": 0.000762939453125
+    },
+    "EMPS/validation": {
+      "count": 74,
+      "empty_records": 0,
+      "maximum": 0.9235687255859375,
+      "mean": 0.36021278999947215,
+      "median": 0.3256072998046875,
+      "minimum": 0.0021514892578125
+    },
+    "HRTEM/test": {
+      "count": 62,
+      "empty_records": 0,
+      "maximum": 0.1888527274131775,
+      "mean": 0.04402469627318844,
+      "median": 0.030247926712036133,
+      "minimum": 0.008544504642486572
+    },
+    "HRTEM/train": {
+      "count": 277,
+      "empty_records": 0,
+      "maximum": 0.565657913684845,
+      "mean": 0.05897940840531773,
+      "median": 0.033154428005218506,
+      "minimum": 0.0004239082336425781
+    },
+    "HRTEM/validation": {
+      "count": 68,
+      "empty_records": 0,
+      "maximum": 0.0625307559967041,
+      "mean": 0.02318001231726478,
+      "median": 0.02076321840286255,
+      "minimum": 0.002012789249420166
+    }
+  },
+  "hrtem_training_patch_counts": {
+    "at_least_1_percent": 12184,
+    "at_least_5_percent": 10596,
+    "empty": 54046,
+    "nonempty": 13026,
+    "total": 67072
+  },
+  "limitations": [
+    "Different resolutions may conceal duplicates.",
+    "Near-duplicates and overlapping crops are not detected.",
+    "Acquisition-level independence is not established."
+  ],
+  "passed": true,
+  "schema_version": 1,
+  "total_records": 1128,
+  "unique_image_fingerprints": 1128
+}

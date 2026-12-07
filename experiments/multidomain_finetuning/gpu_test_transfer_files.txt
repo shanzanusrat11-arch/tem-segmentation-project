@@ -1,0 +1,124 @@
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_01.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_02.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_03.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_04.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_05.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_06.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_07.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_08.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_09.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_10.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_11.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_12.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_13.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_14.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_15.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_01.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_02.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_03.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_04.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_05.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_06.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_07.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_08.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_09.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_10.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_11.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_12.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_13.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_14.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_15.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_16.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_17.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_01.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_02.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_03.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_04.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_05.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_06.dm3
+Data/Raw/HRTEM/images/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_07.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_01.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_02.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_03.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_04.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_05.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_06.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_07.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_08.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_09.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_10.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_01.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_02.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_03.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_04.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_05.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_06.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_07.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_08.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_09.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_10.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_11.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_12.dm3
+Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_13.dm3
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_01_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_02_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_03_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_04_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_05_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_06_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_07_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_08_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_09_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_10_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_11_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_12_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_13_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_14_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_160kx_1800e_0p1596s_15_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_01_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_02_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_03_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_04_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_05_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_06_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_07_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_08_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_09_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_10_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_11_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_12_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_13_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_14_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_15_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_16_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_205kx_2640e_0p1596s_17_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_01_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_02_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_03_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_04_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_05_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_06_label.png
+Data/Raw/HRTEM/labels/2021_10_06 20nm Au nanoparticles on UTC/20211006_Au_UTC_330kx_2650e_0p1596s_07_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_01_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_02_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_03_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_04_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_05_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_06_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_07_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_08_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_09_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_1000e_0p0798s_10_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_01_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_02_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_03_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_04_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_05_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_06_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_07_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_08_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_09_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_10_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_11_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_12_label.png
+Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_13_label.png

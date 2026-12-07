@@ -1,0 +1,36 @@
+{
+  "parameter_counts": {
+    "total": 22596449,
+    "trainable": 539873,
+    "frozen": 22056576
+  },
+  "training_batches": 8,
+  "training_losses": [
+    1.303828239440918,
+    1.397350549697876,
+    1.3660860061645508,
+    1.2522951364517212,
+    1.324018120765686,
+    1.290061593055725,
+    1.26438307762146,
+    1.3390175104141235
+  ],
+  "training_batch_seconds": [
+    43.90176536998479,
+    0.01782773295417428,
+    0.016731435025576502,
+    0.016606072953436524,
+    0.01670168701093644,
+    0.0166073230211623,
+    0.017023625026922673,
+    0.017212106962688267
+  ],
+  "mean_batch_seconds_excluding_first": 0.016958568993556713,
+  "pilot_validation_seconds": 5.8179463050328195,
+  "pilot_validation_patches": 828,
+  "pilot_validation_macro_dice": 0.4598254030261903,
+  "peak_gpu_memory_gib": 0.32698917388916016,
+  "changed_decoder_tensors": 18,
+  "encoder_unchanged": true,
+  "test_evaluation_performed": false
+}

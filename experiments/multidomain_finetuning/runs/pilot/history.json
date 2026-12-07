@@ -1,0 +1,72 @@
+[
+  {
+    "changed_parameter_tensors": 22,
+    "epoch": 1,
+    "epoch_seconds": 265.67669997300254,
+    "train_loss": 1.1653469200246036,
+    "training_seconds": 264.5325445579947,
+    "validation_domains": {
+      "Co3O4": {
+        "dice": 0.3675403476905355,
+        "iou": 0.25094141291212235,
+        "patches": 48,
+        "predicted_foreground": 0.15384229024251303,
+        "records": 12,
+        "true_foreground": 0.34560426076253253
+      },
+      "EMPS": {
+        "dice": 0.7273408585299462,
+        "iou": 0.6186767305166093,
+        "patches": 12,
+        "predicted_foreground": 0.22052637736002603,
+        "records": 12,
+        "true_foreground": 0.23015213012695312
+      },
+      "HRTEM": {
+        "dice": 0.05342718673799405,
+        "iou": 0.027527405894854317,
+        "patches": 768,
+        "predicted_foreground": 0.20037327210108438,
+        "records": 3,
+        "true_foreground": 0.02410668134689331
+      }
+    },
+    "validation_macro_dice": 0.38276946431949194,
+    "validation_macro_iou": 0.29904851644119534
+  },
+  {
+    "changed_parameter_tensors": 22,
+    "epoch": 2,
+    "epoch_seconds": 162.6221793179866,
+    "train_loss": 1.1072373744100332,
+    "training_seconds": 160.66192835796392,
+    "validation_domains": {
+      "Co3O4": {
+        "dice": 0.410288604427763,
+        "iou": 0.2839471765923059,
+        "patches": 48,
+        "predicted_foreground": 0.15164661407470703,
+        "records": 12,
+        "true_foreground": 0.34560426076253253
+      },
+      "EMPS": {
+        "dice": 0.7196320474928597,
+        "iou": 0.6106647585765362,
+        "patches": 12,
+        "predicted_foreground": 0.22528076171875,
+        "records": 12,
+        "true_foreground": 0.23015213012695312
+      },
+      "HRTEM": {
+        "dice": 0.04996943631354487,
+        "iou": 0.025741825683001745,
+        "patches": 768,
+        "predicted_foreground": 0.21323851744333902,
+        "records": 3,
+        "true_foreground": 0.02410668134689331
+      }
+    },
+    "validation_macro_dice": 0.3932966960780559,
+    "validation_macro_iou": 0.30678458695061467
+  }
+]

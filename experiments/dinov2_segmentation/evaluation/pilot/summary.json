@@ -1,0 +1,79 @@
+{
+  "mode": "pilot",
+  "split": "validation",
+  "records": 3,
+  "total_method_record_evaluations": 3,
+  "checkpoints_unchanged": true,
+  "elapsed_seconds": 23.146346666966565,
+  "methods": {
+    "D": {
+      "domains": {
+        "EMPS": {
+          "records": 1,
+          "groups": 1,
+          "patches": 1,
+          "dice": 0.9717482178557725,
+          "dice_valid_records": 1,
+          "iou": 0.9450489021564084,
+          "iou_valid_records": 1,
+          "precision": 0.9577262956770958,
+          "precision_valid_records": 1,
+          "recall": 0.986186826249129,
+          "recall_valid_records": 1,
+          "true_foreground": 0.3722686767578125,
+          "true_foreground_valid_records": 1,
+          "predicted_foreground": 0.383331298828125,
+          "predicted_foreground_valid_records": 1,
+          "tp": 24060,
+          "fp": 1062,
+          "fn": 337,
+          "tn": 40077
+        },
+        "HRTEM": {
+          "records": 1,
+          "groups": 1,
+          "patches": 961,
+          "dice": 0.9515463371045179,
+          "dice_valid_records": 1,
+          "iou": 0.9075711886748162,
+          "iou_valid_records": 1,
+          "precision": 0.944206701958589,
+          "precision_valid_records": 1,
+          "recall": 0.9590009730781706,
+          "recall_valid_records": 1,
+          "true_foreground": 0.01561969518661499,
+          "true_foreground_valid_records": 1,
+          "predicted_foreground": 0.015864431858062744,
+          "predicted_foreground_valid_records": 1,
+          "tp": 251311,
+          "fp": 14850,
+          "fn": 10744,
+          "tn": 16500311
+        },
+        "Co3O4": {
+          "records": 1,
+          "groups": 1,
+          "patches": 9,
+          "dice": 0.9555549499959125,
+          "dice_valid_records": 1,
+          "iou": 0.9148925067835525,
+          "iou_valid_records": 1,
+          "precision": 0.9612214689059045,
+          "precision_valid_records": 1,
+          "recall": 0.9499548491963157,
+          "recall_valid_records": 1,
+          "true_foreground": 0.21121978759765625,
+          "true_foreground_valid_records": 1,
+          "predicted_foreground": 0.20874404907226562,
+          "predicted_foreground_valid_records": 1,
+          "tp": 52599,
+          "fp": 2122,
+          "fn": 2771,
+          "tn": 204652
+        }
+      },
+      "macro_dice": 0.9596165016520676,
+      "macro_iou": 0.9225041992049258
+    }
+  }
+}

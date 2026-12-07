@@ -1,0 +1,13 @@
+{
+  "group_id": "HRTEM:2021_12_15 5nm Au nanoparticles on 5nm SiN",
+  "height_px": 4096,
+  "image_id": "HRTEM:2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_01.dm3",
+  "image_path": "Data/Raw/HRTEM/images/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_01.dm3",
+  "label_path": "Data/Raw/HRTEM/labels/2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_01_label.png",
+  "label_type": "binary",
+  "material": "Au",
+  "source_dataset": "HRTEM",
+  "source_folder": "2021_12_15 5nm Au nanoparticles on 5nm SiN",
+  "split": "validation",
+  "width_px": 4096
+}

@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "input_channels": 1,
+  "input_size": 256,
+  "patch_size": 256,
+  "image_dtype": "float32",
+  "image_range": [0, 1],
+  "mask_values": [0, 1],
+  "datasets": {
+    "EMPS": {
+      "source": "existing_tensors",
+      "spatial_processing": "existing_resize",
+      "normalization": "uint8_divide_255",
+      "mask_processing": "existing_binary_mask"
+    },
+    "HRTEM": {
+      "source": "raw_images",
+      "spatial_processing": "native_resolution_patches",
+      "normalization": "source_record_minmax",
+      "mask_processing": "binary_foreground"
+    },
+    "Co3O4": {
+      "source": "hdf5",
+      "spatial_processing": "native_resolution_patches",
+      "normalization": "source_record_minmax",
+      "mask_processing": "foreground_channel_1"
+    }
+  },
+  "training": {
+    "patch_extraction": "lazy",
+    "sampling": "domain_balanced",
+    "domain_weights": {
+      "EMPS": 1,
+      "HRTEM": 1,
+      "Co3O4": 1
+    }
+  },
+  "validation": {
+    "patch_stride": 256,
+    "deterministic": true,
+    "augmentation": false
+  },
+  "evaluation": {
+    "patch_stride": 128,
+    "stitching": "weighted_hann",
+    "minimum_stitching_weight": 0.001,
+    "augmentation": false
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "mode": "pilot",
+  "split": "validation",
+  "frozen_weights": true,
+  "fine_tuning": false,
+  "patch_size": 256,
+  "stride": 128,
+  "threshold": 0.5,
+  "batch_size": 12,
+  "stitching": "weighted_hann",
+  "minimum_weight": 0.001,
+  "manifest_sha256": "d8f0fdd36023331c56854675d92567ca675a5107dedb094a0e355c46623e2323",
+  "preprocessing_sha256": "3e0f8576493392069223cb17fad52b023520cba65b073e7247b54b7c3fd8b0d7",
+  "evaluation_script_sha256": "8110bb36bc0401c927ef05fea22d04230d145d9b9df87931ac650fbe84681687",
+  "data_loader_sha256": "f3d3573a068f97cad9887f7f1ac1f35adf53dbe3c38ce1a6f59e4761dd672bd1",
+  "model_source_sha256": "fa032151043ddce551800b2381e14adb7086407798288c59a469eecdcc40f802",
+  "metric_source_sha256": "b508ab697e32c601fb07a8f1baf580ab9588501b9e52f5987cf4628d11752148",
+  "torch_version": "2.6.0+cu124",
+  "gpu": "NVIDIA H100 PCIe",
+  "checkpoint_sha256": {
+    "A": "9cc32a686193ac69a00effff8743f0e46439c1da57a5445db3386ea888dfb14d",
+    "B": "c1541b7c80cdc93f8f9d1a5da51d20566417522442e550b42934f59d9d1a8e82",
+    "C": "2669ec9e01de19b5261800e9c707f6416c08982be85efdad069973e3bcd24031"
+  },
+  "selected_image_ids": [
+    "EMPS:03a1d18cc6",
+    "HRTEM:2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_01.dm3",
+    "Co3O4:064"
+  ],
+  "example_image_ids": [
+    "Co3O4:064",
+    "EMPS:03a1d18cc6",
+    "HRTEM:2021_12_15 5nm Au nanoparticles on 5nm SiN/20211215_Au_SiN_160kx_1310e_0p3192s_01.dm3"
+  ],
+  "otsu_polarity": "bright_foreground",
+  "identity_control": "ground_truth_sanity_check"
+}

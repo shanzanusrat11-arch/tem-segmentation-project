@@ -1,0 +1,40 @@
+{
+  "architecture": "DINOv2 ViT-S/14 + CNN decoder",
+  "encoder_frozen": true,
+  "training_domain": "multidomain",
+  "epochs": 100,
+  "max_hours": 8.0,
+  "learning_rate": 0.0001,
+  "optimizer": "Adam",
+  "loss": "BCE + soft Dice",
+  "seed": 42,
+  "batch_size": 12,
+  "batches_per_epoch": 128,
+  "patch_size": 256,
+  "encoder_input_size": 266,
+  "prediction_threshold": 0.5,
+  "checkpoint_selection": "validation_macro_dice",
+  "parameter_counts": {
+    "total": 22596449,
+    "trainable": 539873,
+    "frozen": 22056576
+  },
+  "pretrained_weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "dinov2_commit": "7764ea0f912e53c92e82eb78a2a1631e92725fc8",
+  "torch_version": "2.6.0+cu124",
+  "gpu": "NVIDIA H100 PCIe",
+  "source_sha256": {
+    "train_dinov2.py": "2a7e8c8c186365f3dfbe7359acff20772d0d6babf00571814fd09135f6115cf7",
+    "dinov2_model.py": "db2399138b038aeccde9db4c1fcdd5b8af74565ab2eae15d9e596f864e93488b",
+    "multidomain_sampler.py": "2ea18e4028b19f043a7f8fb2d29ecf2c975a213957e56c215376e7bf0b908d27",
+    "multidomain_validation.py": "b508ab697e32c601fb07a8f1baf580ab9588501b9e52f5987cf4628d11752148",
+    "multidomain_data.py": "00e769b5fa2e25cfdcdfa2faf4d48afc4f0a7f8302e5bddf6f85da5d7f466e4a",
+    "train_report.py": "fa032151043ddce551800b2381e14adb7086407798288c59a469eecdcc40f802"
+  },
+  "data_sha256": {
+    "multidomain_manifest.json": "d8f0fdd36023331c56854675d92567ca675a5107dedb094a0e355c46623e2323",
+    "training_patch_index.json": "c775e6cc312a18b66010628031f5e58724c2c117e841fd9e32c87592f47d837f",
+    "sampling_config.json": "be61786f1f0e3d2c15c376fad4945dfbd711a8bb951387e08a699f6da86e98e4",
+    "preprocessing_config.json": "3e0f8576493392069223cb17fad52b023520cba65b073e7247b54b7c3fd8b0d7"
+  }
+}

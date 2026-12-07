@@ -1,0 +1,15 @@
+{
+  "group_id": "EMPS:EMPS:03a1d18cc6",
+  "height_px": 512,
+  "image_id": "EMPS:03a1d18cc6",
+  "image_path": "Data/Raw/EMPs/images/03a1d18cc6.png",
+  "label_path": "Data/Raw/EMPs/segmaps/03a1d18cc6.png",
+  "label_type": "instance",
+  "material": null,
+  "original_fold": 0,
+  "pixel_sha256": "30d592226af87222fe0c488a2d2bbd31f2aed93ef5e7d4bbda09d2fd395b43d8",
+  "source_dataset": "EMPS",
+  "source_folder": "Data/Raw/EMPs",
+  "split": "validation",
+  "width_px": 513
+}

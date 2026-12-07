@@ -13,3 +13,17 @@ data/inputs/
 
 # Historical EMPS qualitative figure retained locally
 /experiments/gpu_100_epochs_checkpoint/artifacts/predictions.png
+
+
+# Multi-domain development and verification files
+*.bak
+/backups/
+/logs/
+/verification/
+/report-multidomain-draft.pdf
+/report_dynamic_test.pdf
+/report_dynamic_test.typ
+
+# Intermediate report drafts
+/report-formatted-draft.pdf
+/report-refined-draft.pdf

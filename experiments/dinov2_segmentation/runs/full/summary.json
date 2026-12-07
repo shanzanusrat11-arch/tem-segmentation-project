@@ -1,0 +1,19 @@
+{
+  "architecture": "DINOv2 ViT-S/14 + CNN decoder",
+  "completed_epochs": 100,
+  "requested_epochs": 100,
+  "stop_reason": "requested_epochs_completed",
+  "best_epoch": 85,
+  "baseline_macro_dice": 0.3262082613667165,
+  "best_macro_dice": 0.9100533897446731,
+  "best_macro_iou": 0.8495575863967701,
+  "optimization_updates": 12800,
+  "patch_exposures": 153600,
+  "best_checkpoint_sha256": "d9bebd79129c4c6fb419150165f1919fd08936ff14f2e0fea7b5f38268100631",
+  "pretrained_weights_sha256": "b938bf1bc15cd2ec0feacfe3a1bb553fe8ea9ca46a7e1d8d00217f29aef60cd9",
+  "encoder_unchanged": true,
+  "original_checkpoints_unchanged": true,
+  "peak_gpu_memory_gib": 0.32698917388916016,
+  "elapsed_seconds": 18201.186943181034,
+  "test_evaluation_performed": false
+}

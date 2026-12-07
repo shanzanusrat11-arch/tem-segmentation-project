@@ -1,0 +1,13 @@
+{
+  "group_id": "HRTEM:2022_06_15 5nm Au nanoparticle on UTC noise series",
+  "height_px": 4096,
+  "image_id": "HRTEM:2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_13.dm3",
+  "image_path": "Data/Raw/HRTEM/images/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_13.dm3",
+  "label_path": "Data/Raw/HRTEM/labels/2022_06_15 5nm Au nanoparticle on UTC noise series/20220615_Au_UTC_330kx_2770e_0p3192s_13_label.png",
+  "label_type": "binary",
+  "material": "Au",
+  "source_dataset": "HRTEM",
+  "source_folder": "2022_06_15 5nm Au nanoparticle on UTC noise series",
+  "split": "test",
+  "width_px": 4096
+}

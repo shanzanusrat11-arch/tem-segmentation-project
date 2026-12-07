@@ -1,0 +1,15 @@
+{
+  "foreground_channel": 1,
+  "group_id": "Co3O4_parent_03",
+  "hdf5_index": 128,
+  "height_px": 512,
+  "image_id": "Co3O4:128",
+  "image_path": "Data/Raw/Co3O4/training_images.h5::images[128]",
+  "label_path": "Data/Raw/Co3O4/training_labels.h5::labels[128]",
+  "label_type": "one_hot_binary",
+  "material": "Co3O4",
+  "source_dataset": "Co3O4",
+  "source_folder": "Data/Raw/Co3O4",
+  "split": "test",
+  "width_px": 512
+}

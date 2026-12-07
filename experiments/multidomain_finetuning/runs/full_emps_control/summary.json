@@ -1,0 +1,12 @@
+{
+  "baseline_macro_dice": 0.3699202400778472,
+  "baseline_outperformed": true,
+  "best_checkpoint_sha256": "c1541b7c80cdc93f8f9d1a5da51d20566417522442e550b42934f59d9d1a8e82",
+  "best_epoch": 9,
+  "best_macro_dice": 0.3842728376853877,
+  "completed_epochs": 100,
+  "macro_dice_improvement": 0.01435259760754054,
+  "original_checkpoint_unchanged": true,
+  "test_evaluation_performed": false,
+  "training_domain": "emps-only"
+}
