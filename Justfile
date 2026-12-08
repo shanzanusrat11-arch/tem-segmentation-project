@@ -24,3 +24,6 @@ reproduce: build
 
 analyze: build
     podman run --rm -v "$(pwd):/work" -w /work tem-segmentation-emps make analyze
+
+presentation: build
+    podman run --rm -v "$(pwd):/work" -w /work tem-segmentation-emps make presentation

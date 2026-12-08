@@ -56,3 +56,13 @@ analyze:
 	python experiments/multidomain_finetuning/analysis/make_qualitative_figures.py
 	python analysis/build_report_data.py
 	test -s artifacts/report_data.json
+
+.PHONY: presentation
+
+presentation:
+	python analysis/build_phase1_report_data.py
+	python analysis/build_report_data.py
+	test -s artifacts/phase1_report_data.json
+	test -s artifacts/report_data.json
+	typst compile --root . presentation/slides.typ presentation/slides.pdf
+	test -s presentation/slides.pdf

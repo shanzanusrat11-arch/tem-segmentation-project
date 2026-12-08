@@ -473,3 +473,44 @@ verified during this final test.
 
 Regenerated figures may differ at the byte level because of
 rendering metadata and plotting environment differences.
+
+
+## Reproducible Final Presentation
+
+The final in-person presentation is implemented using
+Typst 0.13.1 with a modular presentation theme.
+
+### Generate the presentation
+
+```bash
+just presentation
+```
+
+This command regenerates the reporting JSON files and
+compiles the presentation using existing scientific figures.
+
+To regenerate the scientific analysis and figures first:
+
+```bash
+just analyze
+just presentation
+```
+
+### Presentation files
+
+- `presentation/slides.typ`: scientific presentation source.
+- `presentation/theme.typ`: reusable presentation theme.
+- `presentation/slides.pdf`: compiled final presentation.
+
+### Reproducibility
+
+- Containerized computational environment using Podman.
+- Dynamically loaded experimental metrics.
+- Dynamically generated numerical conclusions.
+- Scientific figures derived from experimental analysis.
+- Modular Python and Typst implementation.
+- No additional model training required when the necessary
+  analysis outputs are available.
+
+The presentation build and dynamic numerical updates were
+verified in the existing containerized environment.
